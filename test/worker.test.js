@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
+import { readFileSync } from 'node:fs';
 import { buildTimetable } from '../tools/gtfs.mjs';
 import { createWorker } from '../src/worker.js';
 import { localToMs } from '../src/time.js';
@@ -13,6 +14,7 @@ const board = {
 const kv = { get: async (k) => (k === 'board' ? JSON.stringify(board) : null) };
 const assets = { fetch: async () => new Response('<html>page</html>', { headers: { 'content-type': 'text/html' } }) };
 const now = localToMs(2026, 12, 2, 8, 0);
+const forecast = JSON.parse(readFileSync(new URL('./fixtures/openmeteo_hamburg_center.json', import.meta.url)));
 
 function fakeUpstream({ gtiFails = false } = {}) {
   const calls = { gti: 0, weather: 0 };
@@ -23,10 +25,8 @@ function fakeUpstream({ gtiFails = false } = {}) {
       if (gtiFails) return new Response('down', { status: 503 });
       return Response.json({ returnCode: 'OK', time: { date: '02.12.2026', time: '08:00' }, departures: [{ line: { name: '3', direction: 'Kraftwerk Tiefstack', type: { simpleType: 'BUS' } }, timeOffset: 4, delay: 60 }] });
     }
-    if (url.startsWith('https://api.brightsky.dev/')) {
-      calls.weather++;
-      return Response.json(url.includes('/alerts') ? { alerts: [] } : { weather: [] });
-    }
+    if (url.startsWith('https://api.brightsky.dev/alerts')) { calls.weather++; return Response.json({ alerts: [] }); }
+    if (url.startsWith('https://api.open-meteo.com/')) { calls.weather++; return Response.json(forecast); }
     throw new Error('unexpected ' + url);
   };
   return { fetch, calls };
@@ -69,7 +69,9 @@ test('with HVV credentials it serves live times, cached for 25 s', async () => {
   t += 20_000;
   await w.fetch(req('/api/board', 't'), env);
   assert.equal(up.calls.gti, 2);
-  assert.equal(up.calls.weather, 2); // weather + alerts once; cached for 10 minutes
+  assert.equal(up.calls.weather, 2); // forecast + warnings once; cached for 10 minutes
+  assert.equal(b.weather.hours.length, 12);
+  assert.equal(b.weather.precipSummary, 'Rain likely until 10'); // at 08:00 it's already raining
 });
 
 test('if HVV fails it falls back to the timetable and says why', async () => {

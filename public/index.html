@@ -17,6 +17,7 @@
   :root {
     --bg: #0E1116; --card: #171B22; --line: #252B35; --text: #F2F4F7; --muted: #8B95A5; --dim: #5D6676;
     --live: #3DDC84; --late: #FFB020; --bad: #FF5A5F; --sched: #A9B1BD;
+    --rain: #4EA8FF; --rain-dim: #3A79B8; --wind: #E3CC5A; --windy: #FFB547; --warn: #FFB547; --sun: #FFC94D;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; background: var(--bg); color: var(--text); }
@@ -63,18 +64,39 @@
   .cancel .dest { color: var(--dim); text-decoration: line-through; }
   .empty { color: var(--dim); padding: 8px 0; font-size: 14px; }
 
-  .weather { display: flex; gap: 14px; align-items: center; }
-  .wnow { display: flex; align-items: center; gap: 8px; min-width: 104px; }
-  .wnow .ico { font-size: 34px; }
-  .wnow .t { font-size: 30px; font-weight: 700; }
-  .hours { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0; }
-  .hours::-webkit-scrollbar { display: none; }
-  .hr { text-align: center; font-size: 13px; color: var(--muted); min-width: 40px; }
-  .hr .ico { font-size: 20px; display: block; margin: 2px 0; }
-  .hr b { color: var(--text); font-size: 15px; display: block; }
-  .hr .rain { color: #6FB7FF; }
-  .hr .wind { color: var(--dim); }
-  .hr .rain, .hr .wind { white-space: nowrap; font-size: 12px; }
+  /* Weather card, laid out like DoorBoard SF's: now, summaries, 12-hour strip, key. */
+  .wx-frame { border-radius: 16px; padding: 2px; margin-bottom: 10px; background: transparent; }
+  .wx-frame.rain { background: var(--rain); }
+  .wx-frame.warn { background: var(--warn); }
+  .wx-frame.rain.warn { background: repeating-linear-gradient(45deg, var(--rain) 0 14px, var(--warn) 14px 28px); }
+  .wx { background: var(--card); border-radius: 14px; padding: 10px 12px 8px; }
+  .wx-now { display: flex; align-items: center; gap: 8px; }
+  .wx-now svg { width: 46px; height: 46px; flex: none; }
+  .wx-temp { font-size: 46px; font-weight: 700; letter-spacing: -1px; line-height: 1; }
+  .wx-cond { flex: 1; min-width: 0; margin-left: 4px; }
+  .wx-cond b { display: block; font-size: 17px; font-weight: 600; }
+  .wx-cond span { font-size: 13px; color: var(--muted); }
+  .wx-info { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 2.5px solid var(--warn); color: var(--warn); background: none; padding: 0; font: 700 18px/1 Georgia, serif; }
+  .wx-sum { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+  .wx-sum div { flex: 1; min-width: 0; font-size: 13px; color: var(--muted); }
+  .wx-sum div b { display: block; color: var(--text); font-weight: 600; font-size: 14px; }
+  .pills { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+  .pill { white-space: nowrap; font-size: 13px; font-weight: 700; color: #000; border-radius: 999px; padding: 4px 10px; background: var(--rain); }
+  .pill.uv { background: var(--sun); }
+  .wx-hours { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); margin-top: 8px; text-align: center; }
+  .wx-hours > div { display: flex; flex-direction: column; align-items: center; }
+  .wx-hours .h { font-size: 11px; color: var(--muted); }
+  .wx-hours svg { width: 24px; height: 24px; margin: 2px 0; }
+  .wx-hours .t { font-size: 15px; font-weight: 700; }
+  .wx-hours .p { font-size: 13px; color: var(--rain-dim); }
+  .wx-hours .p.hi { color: var(--rain); font-weight: 700; }
+  .wx-hours .w { font-size: 13px; color: var(--wind); }
+  .wx-hours .w.hi { color: var(--windy); font-weight: 700; }
+  .wx-key { display: flex; gap: 6px; margin-top: 6px; font-size: 11px; color: var(--dim); white-space: nowrap; }
+  .wx-key .sun { flex: 1; overflow: hidden; text-overflow: ellipsis; }
+  .wx-key .r { color: var(--rain); } .wx-key .wk { color: var(--wind); }
+  .wx-alerts { margin-top: 8px; }
+  .wx-alerts .alert { margin-bottom: 6px; }
 
   footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: var(--dim); font-size: 11px; margin: 14px 2px 0; }
   button { white-space: nowrap; font: inherit; color: var(--text); background: var(--line); border: 0; border-radius: 10px; padding: 8px 12px; }
@@ -112,6 +134,7 @@ function token() {
 $('save').onclick = () => { localStorage.setItem('board-token', $('tok').value.trim()); $('setup').style.display = 'none'; load(); };
 
 // ---- data ----
+let lastWeatherBoard = null;
 let board = null, fetchedAt = 0, lastTry = 0, timer = null, failing = null;
 async function load() {
   clearTimeout(timer);
@@ -160,7 +183,75 @@ function badgeStyle(d) {
 // Always Hamburg time, whatever time zone the phone is set to.
 const hhmm = (ms) => new Date(ms).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' });
 const hourOf = (ms) => new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Berlin' }).format(ms);
-const ICON = { 'clear-day': '☀️', 'clear-night': '🌙', 'partly-cloudy-day': '⛅', 'partly-cloudy-night': '☁️', cloudy: '☁️', fog: '🌫️', wind: '💨', rain: '🌧️', sleet: '🌨️', snow: '❄️', hail: '🌨️', thunderstorm: '⛈️' };
+// ---- weather icons: the same drawings as DoorBoard SF, as SVG (viewBox 0–100) ----
+const C = { sun: '#FFC94D', moon: '#E6E1C5', cloud: '#C9D1DA', cloudDark: '#8C96A3', rain: '#4EA8FF', bolt: '#FFD93D', snow: '#F2F4F7' };
+function sunSvg(cx, cy, r) {
+  let rays = '';
+  for (let i = 0; i < 8; i++) {
+    const a = i * Math.PI / 4;
+    rays += `<line x1="${cx + r * 0.72 * Math.cos(a)}" y1="${cy + r * 0.72 * Math.sin(a)}" x2="${cx + r * Math.cos(a)}" y2="${cy + r * Math.sin(a)}" stroke="${C.sun}" stroke-width="${r * 0.13}" stroke-linecap="round"/>`;
+  }
+  return `<circle cx="${cx}" cy="${cy}" r="${r * 0.55}" fill="${C.sun}"/>${rays}`;
+}
+let moonId = 0;
+function moonSvg(cx, cy, r) {
+  const id = 'm' + (++moonId);
+  return `<mask id="${id}"><rect width="100" height="100" fill="#fff"/><circle cx="${cx + r * 0.45}" cy="${cy - r * 0.35}" r="${r * 0.85}" fill="#000"/></mask><circle cx="${cx}" cy="${cy}" r="${r}" fill="${C.moon}" mask="url(#${id})"/>`;
+}
+const sky = (day, cx, cy, r) => (day ? sunSvg(cx, cy, r) : moonSvg(cx, cy, r * 0.9));
+function cloudSvg(cx, cy, w, col = C.cloud) {
+  const h = w * 0.5, left = cx - w / 2, bottom = cy + h / 2;
+  return `<rect x="${left}" y="${bottom - h * 0.55}" width="${w}" height="${h * 0.55}" rx="${h * 0.28}" fill="${col}"/>`
+    + `<circle cx="${left + w * 0.34}" cy="${bottom - h * 0.5}" r="${h * 0.42}" fill="${col}"/><circle cx="${left + w * 0.6}" cy="${bottom - h * 0.58}" r="${h * 0.55}" fill="${col}"/>`;
+}
+const topCloud = (col) => cloudSvg(52, 40, 82, col);
+function drops(n, len) {
+  let out = '';
+  for (let i = 0; i < n; i++) { const x = 25 + 50 * (i + 0.5) / n; out += `<line x1="${x}" y1="66" x2="${x - 6}" y2="${66 + len * 100 + 4}" stroke="${C.rain}" stroke-width="7" stroke-linecap="round"/>`; }
+  return out;
+}
+function glyph(icon, day) {
+  let g;
+  switch (icon) {
+    case 'CLEAR': g = day ? sunSvg(50, 50, 42) : moonSvg(50, 50, 38); break;
+    case 'MOSTLY_CLEAR': g = sky(day, 42, 42, 34) + cloudSvg(66, 72, 42); break;
+    case 'PARTLY_CLOUDY': g = sky(day, 36, 36, 30) + cloudSvg(56, 64, 70); break;
+    case 'FOG': g = [[30, 80], [50, 90], [70, 75]].map(([y, w]) => `<line x1="${50 - w / 2}" y1="${y}" x2="${50 + w / 2}" y2="${y}" stroke="${C.cloud}" stroke-width="8" stroke-linecap="round"/>`).join(''); break;
+    case 'DRIZZLE': g = topCloud() + drops(3, 0.06); break;
+    case 'RAIN': g = topCloud() + drops(3, 0.16); break;
+    case 'HEAVY_RAIN': g = topCloud(C.cloudDark) + drops(4, 0.22); break;
+    case 'SHOWERS': g = sky(day, 30, 26, 22) + topCloud() + drops(2, 0.16); break;
+    case 'THUNDERSTORM': g = topCloud(C.cloudDark) + `<path d="M56 56 L40 78 L52 78 L44 98 L66 70 L54 70 L62 56Z" fill="${C.bolt}"/>`; break;
+    case 'SNOW': g = topCloud() + [[32, 76], [52, 86], [72, 76]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="${C.snow}"/>`).join(''); break;
+    default: g = cloudSvg(62, 46, 55, C.cloudDark) + cloudSvg(46, 62, 75);
+  }
+  return `<svg viewBox="0 0 100 100" aria-hidden="true">${g}</svg>`;
+}
+
+let alertsOpen = false;
+function renderWeather(w) {
+  const alerts = w?.alerts || [];
+  // Severe and extreme DWD warnings get a banner; every warning is listed behind the card's ⓘ.
+  $('alerts').innerHTML = alerts.filter((a) => a.severity === 'severe' || a.severity === 'extreme')
+    .map((a) => `<details class="alert ${esc(a.severity)}"><summary>⚠︎ ${esc(a.headline)}</summary>${a.description ? `<p>${esc(a.description)}</p>` : ''}</details>`).join('');
+  if (!w?.now) { $('weather').innerHTML = ''; return; }
+  const deg = (t) => `${Math.round(t)}°`;
+  const frame = [w.rainJacket ? 'rain' : '', alerts.length ? 'warn' : ''].join(' ');
+  $('weather').innerHTML = `<div class="wx-frame ${frame}"><section class="wx">
+    <div class="wx-now">${glyph(w.now.icon, w.now.isDay)}<span class="wx-temp">${deg(w.now.temp)}</span>
+      <div class="wx-cond"><b>${esc(w.now.condition)}</b><span>Feels ${deg(w.now.feels)} · H ${deg(w.high)} L ${deg(w.low)}</span></div>
+      ${alerts.length ? '<button class="wx-info" id="wxinfo" aria-label="Weather warnings">i</button>' : ''}</div>
+    <div class="wx-sum"><div><b>${esc(w.precipSummary)}</b>${esc(w.windSummary)}</div>
+      <span class="pills">${w.rainJacket ? '<span class="pill">Bring a rain jacket</span>' : ''}${w.uv ? `<span class="pill uv">UV ${w.uv}</span>` : ''}</span></div>
+    <div class="wx-hours">${w.hours.map((h) => `<div><span class="h">${h.label}</span>${glyph(h.icon, h.isDay)}<span class="t">${deg(h.temp)}</span>
+      <span class="p${h.prob >= 30 ? ' hi' : ''}">${h.prob}</span><span class="w${h.windy ? ' hi' : ''}">${Math.round(h.wind)}</span></div>`).join('')}</div>
+    <div class="wx-key"><span class="sun">${w.sunrise ? `Sunrise ${hhmm(w.sunrise)} · Sunset ${hhmm(w.sunset)}` : ''}</span>
+      <span class="r">% chance of rain</span>·<span class="wk">wind ${esc(w.units || 'km/h')}</span></div>
+    ${alertsOpen && alerts.length ? `<div class="wx-alerts">${alerts.map((a) => `<div class="alert ${esc(a.severity)}"><b>${esc(a.headline)}</b>${a.description ? `<p>${esc(a.description)}</p>` : ''}</div>`).join('')}</div>` : ''}
+  </section></div>`;
+  const info = $('wxinfo');
+  if (info) info.onclick = () => { alertsOpen = !alertsOpen; renderWeather(w); };
+}
 
 function depRow(d, now) {
   const mins = Math.floor((d.expected - now) / 60000);
@@ -204,14 +295,7 @@ function render() {
       ${deps.length ? deps.map((d) => depRow(d, now)).join('') : '<div class="empty">No departures in the next 90 minutes.</div>'}</section>`;
   }).join('');
 
-  const w = board.weather;
-  if (w?.now) {
-    $('weather').innerHTML = `<section class="card weather">
-      <div class="wnow"><span class="ico">${ICON[w.now.icon] || '·'}</span><span class="t">${Math.round(w.now.temp)}°</span></div>
-      <div class="hours">${w.hours.map((h) => `<div class="hr">${hourOf(h.t)}<span class="ico">${ICON[h.icon] || '·'}</span><b>${Math.round(h.temp)}°</b>
-        <span class="${h.precip >= 0.1 ? 'rain' : 'wind'}">${h.precip >= 0.1 ? h.precip.toFixed(1) + ' mm' : Math.round(h.wind) + ' km/h'}</span></div>`).join('')}</div></section>`;
-  } else $('weather').innerHTML = '';
-  $('alerts').innerHTML = (w?.alerts || []).map((a) => `<details class="alert ${esc(a.severity)}"><summary>⚠︎ ${esc(a.headline)}</summary>${a.description ? `<p>${esc(a.description)}</p>` : ''}</details>`).join('');
+  if (board !== lastWeatherBoard) { lastWeatherBoard = board; renderWeather(board.weather); }
   $('attr').textContent = board.attribution || '';
 }
 setInterval(render, 1000);

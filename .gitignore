@@ -4,3 +4,6 @@ private/
 .wrangler/
 node_modules/
 *.zip
+
+# macOS folder metadata
+.DS_Store

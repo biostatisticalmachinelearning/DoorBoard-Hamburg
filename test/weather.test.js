@@ -1,19 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { parseWeather, parseAlerts } from '../src/weather.js';
-
-const weather = JSON.parse(readFileSync(new URL('./fixtures/brightsky/weather_hamburg_center.json', import.meta.url)));
-
-test('parses Bright Sky hourly weather (real response for central Hamburg)', () => {
-  const w = parseWeather(weather, Date.parse('2026-12-01T11:20:00Z'));
-  assert.equal(w.hours.length, 12);
-  assert.equal(w.now.temp, 3.7);
-  assert.equal(w.now.icon, 'cloudy');
-  assert.equal(typeof w.hours[0].precip, 'number');
-  assert.equal(typeof w.hours[0].wind, 'number');
-  assert.ok(w.hours[0].t > Date.parse('2026-12-01T11:00:00Z'));
-});
+import { parseAlerts } from '../src/weather.js';
 
 // Field names follow Bright Sky's /alerts documentation (DWD warnings); content is invented.
 const alerts = {

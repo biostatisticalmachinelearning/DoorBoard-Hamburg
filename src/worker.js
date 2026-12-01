@@ -6,7 +6,8 @@
 
 import { Geofox } from './geofox.js';
 import { timetableDepartures } from './timetable.js';
-import { weatherUrls, parseWeather, parseAlerts } from './weather.js';
+import { alertsUrl, parseAlerts } from './weather.js';
+import { forecastUrl, parseOpenMeteo, buildPanel } from './forecast.js';
 
 const BOARD_FRESH_MS = 25_000;
 const WEATHER_FRESH_MS = 10 * 60_000;
@@ -46,17 +47,22 @@ export function createWorker({ fetch = globalThis.fetch, now = () => Date.now() 
 
   async function weather(config) {
     if (!config.location) return null;
-    if (weatherCache && now() - weatherCache.at < WEATHER_FRESH_MS) return weatherCache.body;
-    const urls = weatherUrls(config.location, now());
-    try {
-      const [w, a] = await Promise.all([fetch(urls.weather), fetch(urls.alerts)]);
-      if (!w.ok || !a.ok) throw new Error(`weather HTTP ${w.status}/${a.status}`);
-      const body = { ...parseWeather(await w.json(), now()), alerts: parseAlerts(await a.json(), config.lang || 'en') };
-      weatherCache = { at: now(), body };
-      return body;
-    } catch (e) {
-      return weatherCache?.body ?? { problem: String(e.message || e) };
+    if (weatherCache && now() - weatherCache.at < WEATHER_FRESH_MS) {
+      return { ...(weatherCache.forecast ? buildPanel(weatherCache.forecast, now()) : {}), alerts: weatherCache.body.alerts };
     }
+    // Forecast (Open-Meteo) and DWD warnings (Bright Sky) are independent: one failing doesn't hide the other.
+    const [f, a] = await Promise.allSettled([
+      fetch(forecastUrl(config.location)).then((r) => { if (!r.ok) throw new Error(`forecast HTTP ${r.status}`); return r.json(); }),
+      fetch(alertsUrl(config.location)).then((r) => { if (!r.ok) throw new Error(`warnings HTTP ${r.status}`); return r.json(); }),
+    ]);
+    if (f.status === 'rejected' && a.status === 'rejected') return weatherCache?.body ?? { problem: String(f.reason?.message || f.reason) };
+    const forecast = f.status === 'fulfilled' ? parseOpenMeteo(f.value) : weatherCache?.forecast ?? null;
+    const body = {
+      ...(forecast ? buildPanel(forecast, now()) : {}),
+      alerts: a.status === 'fulfilled' ? parseAlerts(a.value, config.lang || 'en') : weatherCache?.body?.alerts ?? [],
+    };
+    if (f.status === 'fulfilled') weatherCache = { at: now(), body, forecast };
+    return body;
   }
 
   async function stopBoard(env, board, stop, i) {
@@ -86,7 +92,7 @@ export function createWorker({ fetch = globalThis.fetch, now = () => Date.now() 
       stops,
       weather: w,
       timetableValidUntil: board.timetable?.feed?.end ?? null,
-      attribution: 'Times: Hamburger Verkehrsverbund GmbH (hvv). Weather: Deutscher Wetterdienst via Bright Sky.',
+      attribution: 'Times: Hamburger Verkehrsverbund GmbH (hvv). Weather: Open-Meteo (DWD ICON). Warnings: Deutscher Wetterdienst via Bright Sky.',
     };
     boardCache = { at: now(), body };
     return json(body);
