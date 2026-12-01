@@ -8,6 +8,7 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "find-stop": "node tools/find-stop.mjs",
+    "nearby": "node tools/nearby.mjs",
     "timetable": "node tools/build-timetable.mjs",
     "upload": "wrangler kv key put --binding=BOARD --remote board --path=private/board.json"
   },

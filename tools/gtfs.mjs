@@ -102,3 +102,62 @@ export async function buildTimetable(dir, config) {
   });
   return { v: 1, feed, routes, headsigns, services: svcList, stops };
 }
+
+/** GTFS route_type (basic and extended) to the mode names the board uses. */
+export function modeOf(routeType) {
+  const t = Number(routeType);
+  if (t === 1 || (t >= 400 && t <= 405)) return 'UBAHN';
+  if (t === 109) return 'SBAHN';
+  if (t === 2 || (t >= 100 && t <= 117)) return 'ZUG';
+  if (t === 3 || (t >= 700 && t <= 716) || t === 200 || t === 1500) return 'BUS';
+  if (t === 4 || t === 1000 || t === 1200) return 'FAEHRE';
+  if (t === 0 || (t >= 900 && t <= 906)) return 'TRAM';
+  return 'OTHER';
+}
+
+const MODE_ORDER = ['UBAHN', 'SBAHN', 'ZUG', 'BUS', 'FAEHRE', 'TRAM', 'OTHER'];
+
+function metres(lat1, lon1, lat2, lon2) {
+  const r = Math.PI / 180, R = 6371000;
+  const dLat = (lat2 - lat1) * r, dLon = (lon2 - lon1) * r;
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(a));
+}
+
+/** Stops within radiusM of a point, grouped by stop name, nearest first. Runs offline on the GTFS files. */
+export async function nearbyStops(dir, lat, lon, { radiusM = 1000 } = {}) {
+  const groups = new Map(); // name -> { name, distanceM, platforms: [{id, distanceM}] }
+  const stopName = new Map();
+  await eachRow(dir, 'stops.txt', (r) => {
+    const d = metres(lat, lon, +r.stop_lat, +r.stop_lon);
+    if (!(d <= radiusM)) return;
+    if (!groups.has(r.stop_name)) groups.set(r.stop_name, { name: r.stop_name, distanceM: d, platforms: [] });
+    const g = groups.get(r.stop_name);
+    g.distanceM = Math.min(g.distanceM, d);
+    g.platforms.push({ id: r.stop_id, distanceM: Math.round(d) });
+    stopName.set(r.stop_id, r.stop_name);
+  });
+  if (!groups.size) return [];
+  const tripsAt = new Map(); // name -> Set(trip)
+  await eachRow(dir, 'stop_times.txt', (r) => {
+    const n = stopName.get(r.stop_id);
+    if (n === undefined) return;
+    if (!tripsAt.has(n)) tripsAt.set(n, new Set());
+    tripsAt.get(n).add(r.trip_id);
+  });
+  const allTrips = new Set([...tripsAt.values()].flatMap((s) => [...s]));
+  const tripRoute = new Map();
+  await eachRow(dir, 'trips.txt', (r) => { if (allTrips.has(r.trip_id)) tripRoute.set(r.trip_id, r.route_id); });
+  const routes = new Map();
+  await eachRow(dir, 'routes.txt', (r) => routes.set(r.route_id, r));
+  return [...groups.values()].map((g) => {
+    const rs = [...new Set([...(tripsAt.get(g.name) ?? [])].map((t) => tripRoute.get(t)))].map((id) => routes.get(id)).filter(Boolean);
+    return {
+      name: g.name,
+      distanceM: Math.round(g.distanceM),
+      modes: [...new Set(rs.map((r) => modeOf(r.route_type)))].sort((a, b) => MODE_ORDER.indexOf(a) - MODE_ORDER.indexOf(b)),
+      lines: [...new Set(rs.map((r) => r.route_short_name))].sort((a, b) => a.localeCompare(b, 'de', { numeric: true })),
+      platforms: g.platforms.sort((a, b) => a.distanceM - b.distanceM),
+    };
+  }).filter((g) => g.lines.length).sort((a, b) => a.distanceM - b.distanceM);
+}

@@ -141,7 +141,15 @@ const COLOURS = { // approximate hvv line colours, used when the data has none
   S1: ['#2F9E3A', '#fff'], S2: ['#B51143', '#fff'], S3: ['#622181', '#fff'], S5: ['#0091D2', '#fff'],
 };
 function badgeStyle(d) {
-  if (d.colour && d.colour.toUpperCase() !== 'FFFFFF') return `background:#${d.colour};color:#${d.textColour || 'FFFFFF'}`;
+  if (d.colour && d.colour.toUpperCase() !== 'FFFFFF') {
+    // hvv's data sometimes gives the text the same colour as the background (S3, S5): pick by contrast then.
+    let text = d.textColour;
+    if (!text || text.toUpperCase() === d.colour.toUpperCase()) {
+      const [r, g, b] = [0, 2, 4].map((i) => parseInt(d.colour.slice(i, i + 2), 16));
+      text = 0.299 * r + 0.587 * g + 0.114 * b > 160 ? '000000' : 'FFFFFF';
+    }
+    return `background:#${d.colour};color:#${text}`;
+  }
   const c = COLOURS[d.line];
   if (c) return `background:${c[0]};color:${c[1]}`;
   if (d.type === 'FAEHRE') return 'background:#0091D2;color:#fff';

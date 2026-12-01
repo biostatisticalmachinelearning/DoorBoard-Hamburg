@@ -49,3 +49,20 @@ test('timetable departures are marked scheduled, and lines can be filtered', () 
   const d = timetableDepartures(tt, 0, at(2026, 12, 2, 8, 0), { windowMin: 60, max: 100, lines: ['105'] });
   assert.ok(d.length > 0 && d.every((x) => x.line === '105' && !x.live && x.delaySec === null && !x.cancelled));
 });
+
+import { nearbyStops, modeOf } from '../tools/gtfs.mjs';
+
+test('maps hvv route types to modes', () => {
+  assert.deepEqual([3, 702, 402, 109, 2, 1200, 1].map(modeOf), ['BUS', 'BUS', 'UBAHN', 'SBAHN', 'ZUG', 'FAEHRE', 'UBAHN']);
+});
+
+test('finds stops near a point, grouped by name, with distance, modes and lines', async () => {
+  // Next to the Rathaus (public): Rathausmarkt is a few metres away.
+  const near = await nearbyStops(GTFS, 53.5507, 9.9937, { radiusM: 500 });
+  assert.equal(near[0].name, 'Rathausmarkt');
+  assert.ok(near[0].distanceM < 60);
+  assert.deepEqual(near[0].modes, ['BUS']);
+  assert.deepEqual(near[0].lines, ['3', '105']);
+  assert.equal(near[0].platforms.length, 5);
+  assert.deepEqual(await nearbyStops(GTFS, 53.60, 10.10, { radiusM: 500 }), []);
+});

@@ -14,7 +14,8 @@ export function serviceActive(svc, ymd) {
   return ymd >= svc.s && ymd <= svc.e && svc.w[weekdayIndex(ymd)] === '1';
 }
 
-const ROUTE_TYPE = { 0: 'TRAM', 1: 'UBAHN', 2: 'ZUG', 3: 'BUS', 4: 'FAEHRE', 109: 'SBAHN', 400: 'UBAHN', 700: 'BUS', 702: 'BUS', 715: 'BUS', 1000: 'FAEHRE' };
+// hvv's GTFS uses 3 bus, 702 express bus, 402 U-Bahn, 109 S-Bahn, 2 regional train, 1200 ferry.
+const ROUTE_TYPE = { 0: 'TRAM', 1: 'UBAHN', 2: 'ZUG', 3: 'BUS', 4: 'FAEHRE', 106: 'ZUG', 109: 'SBAHN', 400: 'UBAHN', 401: 'UBAHN', 402: 'UBAHN', 700: 'BUS', 702: 'BUS', 715: 'BUS', 1000: 'FAEHRE', 1200: 'FAEHRE' };
 
 /** Departures at stop index `stopIdx` from `nowMs` to `nowMs + windowMin`, soonest first. */
 export function timetableDepartures(tt, stopIdx, nowMs, { windowMin = 90, max = 20, lines } = {}) {
