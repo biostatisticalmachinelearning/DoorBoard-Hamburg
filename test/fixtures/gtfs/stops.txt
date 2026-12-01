@@ -1,0 +1,6 @@
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,location_type,parent_station,wheelchair_boarding,platform_code
+de:02000:11003:3:110011,,Rathausmarkt,,53.550413000000,9.993980000000,0,,0,
+de:02000:11003:3:110021,,Rathausmarkt,,53.550394000000,9.994040000000,0,,0,
+de:02000:11003:1:110028,,Rathausmarkt,,53.551009000000,9.993843000000,0,,0,
+de:02000:11003:2:110031,,Rathausmarkt,,53.550803000000,9.993838000000,0,,0,
+de:02000:11003:2:110032,,Rathausmarkt,,53.551144000000,9.993529000000,0,,0,

@@ -1,0 +1,51 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { fileURLToPath } from 'node:url';
+import { buildTimetable } from '../tools/gtfs.mjs';
+import { serviceActive, timetableDepartures } from '../src/timetable.js';
+import { localToMs } from '../src/time.js';
+
+const GTFS = fileURLToPath(new URL('./fixtures/gtfs/', import.meta.url));
+// Public central stop; the oracle numbers below were computed independently in Python from the same files.
+const config = { stops: [{ label: 'Rathausmarkt', gtfsName: 'Rathausmarkt' }] };
+const tt = await buildTimetable(GTFS, config);
+const at = (y, m, d, hh, mm) => localToMs(y, m, d, hh, mm);
+const hhmm = (ms) => new Date(ms).toLocaleTimeString('en-GB', { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit' });
+
+test('weekly calendar plus added and removed dates', () => {
+  const s = { w: '1111100', s: 20261120, e: 20271211, add: [20261206], rem: [20261202] };
+  assert.equal(serviceActive(s, 20261201), true); // Tuesday
+  assert.equal(serviceActive(s, 20261202), false); // removed
+  assert.equal(serviceActive(s, 20261205), false); // Saturday
+  assert.equal(serviceActive(s, 20261206), true); // added Sunday
+  assert.equal(serviceActive(s, 20271213), false); // after end
+});
+
+test('builds a compact timetable for the configured stop', () => {
+  assert.equal(tt.stops.length, 1);
+  assert.equal(tt.stops[0].label, 'Rathausmarkt');
+  assert.equal(tt.stops[0].deps.length, 1306);
+  assert.deepEqual(tt.routes.map((r) => r[0]).sort(), ['105', '3']);
+});
+
+test('weekday, Saturday and holiday departures match the oracle', () => {
+  const win = (y, m, d) => timetableDepartures(tt, 0, at(y, m, d, 8, 0), { windowMin: 60, max: 100 });
+  const wed = win(2026, 12, 2);
+  assert.equal(wed.length, 24);
+  assert.deepEqual(wed.slice(0, 3).map((d) => [hhmm(d.planned), d.line, d.direction]), [
+    ['08:03', '3', 'Stadionstraße'], ['08:04', '3', 'Kraftwerk Tiefstack'], ['08:05', '105', 'Lufthansa-Basis (Haupteingang)'],
+  ]);
+  assert.equal(win(2026, 12, 5).length, 13);
+  assert.equal(win(2026, 12, 25).length, 7);
+});
+
+test('late trips from the previous service day appear after midnight', () => {
+  const d = timetableDepartures(tt, 0, at(2026, 12, 2, 23, 50), { windowMin: 70, max: 100 });
+  assert.deepEqual(d.slice(0, 6).map((x) => hhmm(x.planned)), ['23:55', '00:05', '00:15', '00:25', '00:45', '00:52']);
+  assert.equal(d.length, 6);
+});
+
+test('timetable departures are marked scheduled, and lines can be filtered', () => {
+  const d = timetableDepartures(tt, 0, at(2026, 12, 2, 8, 0), { windowMin: 60, max: 100, lines: ['105'] });
+  assert.ok(d.length > 0 && d.every((x) => x.line === '105' && !x.live && x.delaySec === null && !x.cancelled));
+});

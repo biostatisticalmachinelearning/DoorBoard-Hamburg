@@ -1,0 +1,6 @@
+# Personal config, built timetables with real stops, secrets
+private/
+.dev.vars
+.wrangler/
+node_modules/
+*.zip

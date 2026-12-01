@@ -1,0 +1,3 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color,route_desc
+6955_3,61,3,Schenefeld > Bahrenfeld > %SB Holstenstr. > Rathausmarkt > Hbf. > Tiefstack,3,FFFFFF,E2001A,
+14253_3,66,105,Lufthansa Basis  > UKE > Brandstwiete,3,,,

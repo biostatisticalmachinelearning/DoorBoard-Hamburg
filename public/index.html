@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Abfahrt">
+<meta name="theme-color" content="#0E1116">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Abfahrt</title>
+<style>
+  :root {
+    --bg: #0E1116; --card: #171B22; --line: #252B35; --text: #F2F4F7; --muted: #8B95A5; --dim: #5D6676;
+    --live: #3DDC84; --late: #FFB020; --bad: #FF5A5F; --sched: #A9B1BD;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body {
+    font: 16px/1.25 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+    -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums;
+  }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 2px 2px 10px; }
+  #clock { font-size: 34px; font-weight: 700; letter-spacing: -0.5px; }
+  #fresh { font-size: 13px; color: var(--muted); text-align: right; min-width: 0; }
+  #fresh.live b { color: var(--live); } #fresh.sched b { color: var(--sched); } #fresh.stale b { color: var(--bad); }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; margin-right: 5px; vertical-align: 1px; }
+  #fresh.live .dot { animation: pulse 2s infinite; }
+  @keyframes pulse { 50% { opacity: .25; } }
+
+  .alert { border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; font-size: 14px; background: #3A2A12; color: #FFD58A; }
+  .alert.severe, .alert.extreme { background: #43161A; color: #FFB3B5; }
+  .alert summary { font-weight: 600; cursor: pointer; list-style: none; }
+  .alert summary::-webkit-details-marker { display: none; }
+  .alert p { margin: 6px 0 0; color: inherit; opacity: .9; }
+
+  .card { background: var(--card); border-radius: 16px; padding: 12px 14px; margin-bottom: 10px; }
+  .card h2 { font-size: 15px; font-weight: 600; color: var(--muted); margin: 0 0 6px; display: flex; justify-content: space-between; gap: 8px; }
+  .card h2 small { min-width: 0; font-weight: 500; color: var(--dim); font-size: 12px; text-align: right; }
+  .problem { font-size: 12px; color: var(--late); margin: -2px 0 6px; }
+
+  .dep { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+  .dep:first-of-type { border-top: 0; }
+  .badge { justify-self: start; white-space: nowrap; min-width: 44px; padding: 4px 6px; border-radius: 7px; text-align: center; font-weight: 800; font-size: 17px; background: #E2001A; color: #fff; }
+  .dest { font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .badge.long { font-size: 13px; padding: 6px 5px; }
+  .dest .plat { color: var(--dim); font-size: 13px; margin-left: 4px; }
+  .when { text-align: right; white-space: nowrap; }
+  .min { font-size: 26px; font-weight: 750; letter-spacing: -0.5px; }
+  .min small { font-size: 14px; font-weight: 600; margin-left: 2px; }
+  .live .min { color: var(--live); }
+  .late .min { color: var(--late); }
+  .sched .min { color: var(--sched); }
+  .delay { display: block; font-size: 12px; font-weight: 700; color: var(--late); margin-top: -2px; }
+  .ontime { display: block; font-size: 12px; color: var(--live); margin-top: -2px; opacity: .8; }
+  .cancel .min { color: var(--bad); text-decoration: line-through; }
+  .cancel .delay { color: var(--bad); }
+  .cancel .dest { color: var(--dim); text-decoration: line-through; }
+  .empty { color: var(--dim); padding: 8px 0; font-size: 14px; }
+
+  .weather { display: flex; gap: 14px; align-items: center; }
+  .wnow { display: flex; align-items: center; gap: 8px; min-width: 104px; }
+  .wnow .ico { font-size: 34px; }
+  .wnow .t { font-size: 30px; font-weight: 700; }
+  .hours { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0; }
+  .hours::-webkit-scrollbar { display: none; }
+  .hr { text-align: center; font-size: 13px; color: var(--muted); min-width: 40px; }
+  .hr .ico { font-size: 20px; display: block; margin: 2px 0; }
+  .hr b { color: var(--text); font-size: 15px; display: block; }
+  .hr .rain { color: #6FB7FF; }
+  .hr .wind { color: var(--dim); }
+  .hr .rain, .hr .wind { white-space: nowrap; font-size: 12px; }
+
+  footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: var(--dim); font-size: 11px; margin: 14px 2px 0; }
+  button { white-space: nowrap; font: inherit; color: var(--text); background: var(--line); border: 0; border-radius: 10px; padding: 8px 12px; }
+  button.on { background: #1F4D33; color: var(--live); }
+
+  #setup { display: none; background: var(--card); border-radius: 16px; padding: 16px; }
+  #setup input { width: 100%; font: inherit; padding: 10px; margin: 10px 0; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+</style>
+</head>
+<body>
+<header><div id="clock">--:--</div><div id="fresh">Loading…</div></header>
+<div id="setup">
+  <b>Enter your board token</b>
+  <div style="color:var(--muted);font-size:14px;margin-top:4px">It's the BOARD_TOKEN you set on Cloudflare. It stays on this phone.</div>
+  <input id="tok" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <button id="save">Save</button>
+</div>
+<div id="alerts"></div>
+<div id="weather"></div>
+<main id="stops"></main>
+<footer><span id="attr"></span><button id="wake" hidden>Keep screen on</button></footer>
+
+<script>
+'use strict';
+const REFRESH_MS = 30_000, STALE_MS = 75_000;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+// ---- token: from the address (#t=…), so "Add to Home Screen" keeps it, or typed in once ----
+function token() {
+  const m = location.hash.match(/[#&]t=([^&]+)/);
+  if (m) localStorage.setItem('board-token', decodeURIComponent(m[1]));
+  return localStorage.getItem('board-token');
+}
+$('save').onclick = () => { localStorage.setItem('board-token', $('tok').value.trim()); $('setup').style.display = 'none'; load(); };
+
+// ---- data ----
+let board = null, fetchedAt = 0, lastTry = 0, timer = null, failing = null;
+async function load() {
+  clearTimeout(timer);
+  const t = token();
+  if (!t) { $('setup').style.display = 'block'; $('fresh').textContent = ''; return; }
+  lastTry = Date.now();
+  try {
+    const res = await fetch('api/board', { headers: { authorization: 'Bearer ' + t }, cache: 'no-store' });
+    if (res.status === 401) { localStorage.removeItem('board-token'); $('setup').style.display = 'block'; failing = 'Token not accepted'; render(); return; }
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error || 'HTTP ' + res.status);
+    board = body; fetchedAt = Date.now(); failing = null;
+  } catch (e) {
+    failing = navigator.onLine === false ? 'No connection' : String(e.message || e);
+  }
+  render();
+  if (document.visibilityState === 'visible') timer = setTimeout(load, REFRESH_MS);
+}
+// Back on screen (unlock, app switch, Home Screen tap): refresh straight away if it's been a few seconds.
+function wake() { if (document.visibilityState === 'visible' && Date.now() - lastTry > 5000) load(); }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') wake(); else clearTimeout(timer); });
+addEventListener('pageshow', wake); addEventListener('focus', wake); addEventListener('online', wake);
+
+// ---- rendering ----
+const COLOURS = { // approximate hvv line colours, used when the data has none
+  U1: ['#0062AF', '#fff'], U2: ['#E2021B', '#fff'], U3: ['#FFD400', '#000'], U4: ['#00A5A4', '#fff'],
+  S1: ['#2F9E3A', '#fff'], S2: ['#B51143', '#fff'], S3: ['#622181', '#fff'], S5: ['#0091D2', '#fff'],
+};
+function badgeStyle(d) {
+  if (d.colour && d.colour.toUpperCase() !== 'FFFFFF') return `background:#${d.colour};color:#${d.textColour || 'FFFFFF'}`;
+  const c = COLOURS[d.line];
+  if (c) return `background:${c[0]};color:${c[1]}`;
+  if (d.type === 'FAEHRE') return 'background:#0091D2;color:#fff';
+  if (/^X/.test(d.line)) return 'background:#2F9E3A;color:#fff';
+  if (/^6\d\d$/.test(d.line)) return 'background:#1A1A1A;color:#fff;box-shadow:inset 0 0 0 1px #444';
+  return 'background:#E2001A;color:#fff';
+}
+// Always Hamburg time, whatever time zone the phone is set to.
+const hhmm = (ms) => new Date(ms).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Berlin' });
+const hourOf = (ms) => new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Berlin' }).format(ms);
+const ICON = { 'clear-day': '☀️', 'clear-night': '🌙', 'partly-cloudy-day': '⛅', 'partly-cloudy-night': '☁️', cloudy: '☁️', fog: '🌫️', wind: '💨', rain: '🌧️', sleet: '🌨️', snow: '❄️', hail: '🌨️', thunderstorm: '⛈️' };
+
+function depRow(d, now) {
+  const mins = Math.floor((d.expected - now) / 60000);
+  const minText = mins <= 0 ? 'now' : mins < 60 ? `${mins}<small>min</small>` : hhmm(d.expected);
+  const late = d.live && d.delaySec >= 120;
+  const cls = d.cancelled ? 'cancel' : !d.live ? 'sched' : late ? 'late' : 'live';
+  const note = d.cancelled ? '<span class="delay">cancelled</span>'
+    : late ? `<span class="delay">+${Math.round(d.delaySec / 60)} · ${hhmm(d.planned)}</span>`
+    : d.live ? '<span class="ontime">on time</span>' : '';
+  return `<div class="dep ${cls}">
+    <span class="badge${d.line.length > 4 ? ' long' : ''}" style="${badgeStyle(d)}">${esc(d.line)}</span>
+    <span class="dest">${esc(d.direction)}${d.platform ? `<span class="plat">${esc(d.platform)}</span>` : ''}</span>
+    <span class="when"><span class="min">${minText}</span>${note}</span></div>`;
+}
+
+function render() {
+  const now = Date.now();
+  $('clock').textContent = hhmm(now);
+  const age = fetchedAt ? Math.round((now - fetchedAt) / 1000) : null;
+  const anyLive = board?.stops.some((s) => s.source === 'live');
+  const f = $('fresh');
+  if (!board) { f.className = failing ? 'stale' : ''; f.innerHTML = failing ? `<b><span class="dot"></span>${esc(failing)}</b>` : 'Loading…'; }
+  else if (failing || now - fetchedAt > STALE_MS) {
+    f.className = 'stale';
+    f.innerHTML = `<b><span class="dot"></span>${esc(failing || 'Not updating')}</b><br>last update ${age < 120 ? age + ' s' : Math.round(age / 60) + ' min'} ago`;
+  } else {
+    f.className = anyLive ? 'live' : 'sched';
+    f.innerHTML = `<b><span class="dot"></span>${anyLive ? 'Live' : 'Timetable'}</b> · ${age} s ago${anyLive ? '' : '<br>live times once HVV access is set up'}`;
+  }
+  if (!board) return;
+
+  // Older than ~75 s, everything turns grey so stale times can't pass for live ones.
+  const stale = now - fetchedAt > STALE_MS;
+  $('stops').innerHTML = board.stops.map((s) => {
+    // Sorted by expected time, so a late bus drops below one that's on time.
+    const deps = s.departures.filter((d) => d.expected > now - 30_000).sort((a, b) => a.expected - b.expected).slice(0, 8)
+      .map((d) => (stale ? { ...d, live: false } : d));
+    const note = s.source === 'live' ? '' : 'scheduled';
+    return `<section class="card"><h2>${esc(s.label)}<small>${note}</small></h2>
+      ${s.problem ? `<div class="problem">Live times unavailable: ${esc(s.problem)}</div>` : ''}
+      ${deps.length ? deps.map((d) => depRow(d, now)).join('') : '<div class="empty">No departures in the next 90 minutes.</div>'}</section>`;
+  }).join('');
+
+  const w = board.weather;
+  if (w?.now) {
+    $('weather').innerHTML = `<section class="card weather">
+      <div class="wnow"><span class="ico">${ICON[w.now.icon] || '·'}</span><span class="t">${Math.round(w.now.temp)}°</span></div>
+      <div class="hours">${w.hours.map((h) => `<div class="hr">${hourOf(h.t)}<span class="ico">${ICON[h.icon] || '·'}</span><b>${Math.round(h.temp)}°</b>
+        <span class="${h.precip >= 0.1 ? 'rain' : 'wind'}">${h.precip >= 0.1 ? h.precip.toFixed(1) + ' mm' : Math.round(h.wind) + ' km/h'}</span></div>`).join('')}</div></section>`;
+  } else $('weather').innerHTML = '';
+  $('alerts').innerHTML = (w?.alerts || []).map((a) => `<details class="alert ${esc(a.severity)}"><summary>⚠︎ ${esc(a.headline)}</summary>${a.description ? `<p>${esc(a.description)}</p>` : ''}</details>`).join('');
+  $('attr').textContent = board.attribution || '';
+}
+setInterval(render, 1000);
+
+// ---- keep the screen on while it's open (optional) ----
+let lock = null;
+if ('wakeLock' in navigator) {
+  const b = $('wake'); b.hidden = false;
+  b.onclick = async () => {
+    if (lock) { await lock.release(); lock = null; }
+    else { try { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; b.classList.remove('on'); }); } catch { /* not allowed now */ } }
+    b.classList.toggle('on', !!lock);
+  };
+}
+
+load();
+</script>
+</body>
+</html>

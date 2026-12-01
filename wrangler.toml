@@ -1,0 +1,21 @@
+name = "doorboard-hamburg"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+# The page and its icons. Public, contains no data or stops.
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+# Holds "board": stops, location and timetable (private/board.json). Create with:
+#   npx wrangler kv namespace create BOARD
+# and paste the id it prints here.
+[[kv_namespaces]]
+binding = "BOARD"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Secrets, never in this file:
+#   npx wrangler secret put BOARD_TOKEN
+#   npx wrangler secret put GEOFOX_USER       (once HVV sends access)
+#   npx wrangler secret put GEOFOX_PASSWORD   (once HVV sends access)

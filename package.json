@@ -1,0 +1,20 @@
+{
+  "name": "doorboard-hamburg",
+  "private": true,
+  "type": "module",
+  "description": "Personal live departure board for Hamburg (HVV) as a Home Screen web app, with a Cloudflare Worker relay.",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "find-stop": "node tools/find-stop.mjs",
+    "timetable": "node tools/build-timetable.mjs",
+    "upload": "wrangler kv key put --binding=BOARD --remote board --path=private/board.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}

@@ -1,0 +1,1307 @@
+route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed
+6955_3,21,66356214,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114619,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356250,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356321,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356353,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,6,69114675,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356357,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356405,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078268,Brandstwiete,,0,,5612,1,0
+14253_3,1533,69146528,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,2,66356253,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355743,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,642,69114468,Kraftwerk Tiefstack,,0,,2582,1,0
+14253_3,9,69146480,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,20,66355944,Stadionstraße,,1,,2573,1,0
+6955_3,1219,69114258,Hauptbahnhof/ZOB,,0,4347,2569,1,0
+6955_3,28,69114561,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114547,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356344,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356374,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078242,Brandstwiete,,0,,5612,1,0
+6955_3,1,66356434,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355905,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355977,Stadionstraße,,1,,2573,1,0
+6955_3,660,69114477,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078094,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,3,66356291,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114634,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078168,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,23,66355664,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355759,Stadionstraße,,1,,2573,1,0
+6955_3,641,69114472,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,25,66355670,Stadionstraße,,1,,2573,1,0
+14253_3,9,69146521,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355853,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,17,66355968,Stadionstraße,,1,,2573,1,0
+6955_3,23,66355694,Stadionstraße,,1,,2574,1,0
+6955_3,19,66355876,Stadionstraße,,1,,2574,1,0
+6955_3,3,66356293,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356279,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356387,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114463,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,23,66355829,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355762,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355751,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,5,69114559,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146559,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,3,66356204,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146545,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355897,Stadionstraße,,1,,2574,1,0
+6955_3,19,66355861,Stadionstraße,,1,,2574,1,0
+6955_3,1219,69114265,Kraftwerk Tiefstack,,0,4348,2584,1,0
+6955_3,1,66356398,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355804,Stadionstraße,,1,,2573,1,0
+6955_3,2,66356315,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355806,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355894,Stadionstraße,,1,,2574,1,0
+6955_3,3,66356272,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356328,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355777,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,19,66355887,Stadionstraße,,1,,2574,1,0
+6955_3,9,69114496,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,20,68078300,Brandstwiete,,0,,5612,1,0
+6955_3,23,66355692,Stadionstraße,,1,,2574,1,0
+6955_3,3,66356309,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356274,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,56,66355621,"Schenefeld, Schenefelder Platz",,1,,2576,1,0
+6955_3,24,66355678,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355918,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355881,Stadionstraße,,1,,2574,1,0
+6955_3,5,69114658,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,3,68078106,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,19,66355835,Stadionstraße,,1,,2573,1,0
+6955_3,1133,66355688,Stadionstraße,,1,,2573,1,0
+14253_3,1,68078177,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,20,66355719,Stadionstraße,,1,,2573,1,0
+6955_3,6,69114460,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356227,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356437,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355811,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114451,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,56,66356018,Hauptbahnhof/ZOB,,0,,2569,1,0
+6955_3,24,66355978,Stadionstraße,,1,,2573,1,0
+14253_3,1532,68078292,Brandstwiete,,0,,5612,1,0
+14253_3,1,68078139,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,20,68078288,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356208,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356406,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355667,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355810,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355677,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355745,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,23,66355825,Stadionstraße,,1,,2573,1,0
+14253_3,3,68078158,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,17,66355787,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,5,69114469,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,20,68078277,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356198,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355972,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356246,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,56,66356016,Hauptbahnhof/ZOB,,0,,2569,1,0
+6955_3,660,69114424,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355769,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355706,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355699,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355867,Stadionstraße,,1,,2574,1,0
+14253_3,9,69146481,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,5,69114586,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356259,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355948,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355911,Stadionstraße,,1,,2573,1,0
+14253_3,3,68078150,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,3,66356278,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356223,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114540,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356289,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,34,68078088,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,1,68078138,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,1,68078186,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,17,66355998,Stadionstraße,,1,,2574,1,0
+6955_3,17,66356188,U Steinstraße (Deichtorplatz),,0,,2564,1,0
+14253_3,5,69146551,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,1082,68078113,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,6,69114679,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,17,68078243,Brandstwiete,,0,,5612,1,0
+6955_3,4,66356174,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,20,68078289,Brandstwiete,,0,,5612,1,0
+14253_3,17,68078266,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356284,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078147,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,17,66355974,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355899,Stadionstraße,,1,,2574,1,0
+6955_3,2,66356354,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,6,69114664,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355929,Stadionstraße,,1,,2574,1,0
+6955_3,28,69114649,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,17,68078257,Brandstwiete,,0,,5612,1,0
+6955_3,9,69114516,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078089,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,28,69146498,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,17,68078262,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356194,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356313,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355872,Stadionstraße,,1,,2574,1,0
+6955_3,20,66355656,Stadionstraße,,1,,2573,1,0
+6955_3,23,66355695,Stadionstraße,,1,,2574,1,0
+6955_3,9,69114518,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355910,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355912,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355940,Stadionstraße,,1,,2574,1,0
+6955_3,20,66355965,Stadionstraße,,1,,2573,1,0
+6955_3,2,66356403,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114414,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355985,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355657,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355669,Stadionstraße,,1,,2573,1,0
+6955_3,1219,69113851,"Schenefeld, Schenefelder Platz",,1,4357,2576,1,0
+14253_3,3,68078161,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,4,66356176,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1137,66356020,Hauptbahnhof/ZOB,,0,,2569,1,0
+6955_3,10,69114480,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,23,66355816,Stadionstraße,,1,,2573,1,0
+6955_3,23,66355832,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114591,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,9,69146488,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,1532,68078291,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356302,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114605,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114564,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,21,66356429,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,660,69114427,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356275,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,8,69114420,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,642,69113908,Rathausmarkt,,1,,2588,1,0
+14253_3,1,68078241,Brandstwiete,,0,,5612,1,0
+6955_3,8,69114417,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114682,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355860,Stadionstraße,,1,,2574,1,0
+14253_3,1,68078120,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,2,66356258,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114578,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356318,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,8,69114435,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,3,68078297,Brandstwiete,,0,,5612,1,0
+6955_3,9,69114533,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,23,66355924,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355783,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,23,66355747,Stadionstraße,,1,,2574,1,0
+14253_3,5,69146546,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1,66356411,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078216,Brandstwiete,,0,,5612,1,0
+6955_3,17,66355901,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,9,69114492,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,28,69146516,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,22,66356233,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1219,69114259,Hauptbahnhof/ZOB,,0,4349,2569,1,0
+14253_3,9,69146484,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355885,Stadionstraße,,1,,2574,1,0
+6955_3,20,66355967,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355679,Stadionstraße,,1,,2573,1,0
+14253_3,1262,69146535,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,28,69114637,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355845,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,1,68078129,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,19,68078279,Brandstwiete,,0,,5612,1,0
+6955_3,17,66355938,Stadionstraße,,1,,2574,1,0
+6955_3,5,69114575,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,19,68078223,Brandstwiete,,0,,5612,1,0
+6955_3,21,66356420,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,10,69114507,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114574,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,3,68078153,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,5,69114579,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355784,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,28,69114627,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355863,Stadionstraße,,1,,2574,1,0
+6955_3,1,66356319,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355903,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,19,66355990,Stadionstraße,,1,,2573,1,0
+14253_3,17,68078232,Brandstwiete,,0,,5612,1,0
+14253_3,28,69146506,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,660,69114425,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078172,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,9,69114558,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,23,66355821,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355705,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146577,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,3,68078151,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,1,66356237,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,6,69114645,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356332,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078246,Brandstwiete,,0,,5612,1,0
+6955_3,9,69114447,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355934,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,4,66356191,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355923,Stadionstraße,,1,,2573,1,0
+6955_3,56,66356025,Kraftwerk Tiefstack,,0,,2572,1,0
+6955_3,17,66355922,Stadionstraße,,1,,2573,1,0
+14253_3,1532,68078205,Brandstwiete,,0,,5612,1,0
+6955_3,1,66356346,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078235,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356375,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,28,69146517,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,9,69114530,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146537,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,5,69114577,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356348,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356389,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1137,66356017,Hauptbahnhof/ZOB,,0,,2569,1,0
+6955_3,24,66355704,Stadionstraße,,1,,2573,1,0
+14253_3,28,69146501,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,3,66356248,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114544,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356206,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356409,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078267,Brandstwiete,,0,,5612,1,0
+6955_3,9,69114466,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356392,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355855,Stadionstraße,,1,,2574,1,0
+14253_3,1,68078128,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,5,69146542,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355921,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355947,Stadionstraße,,1,,2573,1,0
+6955_3,28,69114499,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356404,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114553,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356306,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356436,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1219,69114269,Kraftwerk Tiefstack,,0,,2586,1,0
+6955_3,19,66355812,Stadionstraße,,1,,2573,1,0
+14253_3,34,68078095,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,5,69114510,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114610,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146555,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1,66356218,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355820,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355723,Stadionstraße,,1,,2573,1,0
+6955_3,19,66356006,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355661,Stadionstraße,,1,,2573,1,0
+6955_3,21,66356432,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114537,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078111,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,19,66355886,Stadionstraße,,1,,2574,1,0
+14253_3,20,68078296,Brandstwiete,,0,,5612,1,0
+14253_3,1532,68078212,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355800,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114523,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114636,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,21,66356213,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355672,Stadionstraße,,1,,2573,1,0
+6955_3,1,66356400,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356361,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355834,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114557,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356281,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356308,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078130,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,17,66355767,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355725,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355879,Stadionstraße,,1,,2574,1,0
+6955_3,19,66355864,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355920,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114588,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355696,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114515,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114680,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,21,66356386,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355792,Stadionstraße,,1,,2573,1,0
+14253_3,20,68078221,Brandstwiete,,0,,5612,1,0
+14253_3,28,69146513,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,20,66355654,Stadionstraße,,1,,2573,1,0
+6955_3,22,66356262,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,8,69114419,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355781,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,5,69114587,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078188,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,5,69146576,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,641,69114479,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355671,Stadionstraße,,1,,2573,1,0
+6955_3,25,66355983,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356296,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,19,68078280,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355988,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355717,Stadionstraße,,1,,2573,1,0
+6955_3,2,66356209,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356249,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,352,66356230,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,21,66356377,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355925,Stadionstraße,,1,,2574,1,0
+6955_3,9,69114519,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114453,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,352,66356182,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355658,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114545,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,660,69114430,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078097,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,5,69146634,Brandstwiete,,0,,5612,1,0
+14253_3,9,69146689,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355866,Stadionstraße,,1,,2574,1,0
+6955_3,9,69114543,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078202,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356421,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114489,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355788,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,20,66355951,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355713,Stadionstraße,,1,,2573,1,0
+14253_3,9,69146666,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356300,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146547,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,19,68078224,Brandstwiete,,0,,5612,1,0
+14253_3,5,69146697,Brandstwiete,,0,,5612,1,0
+14253_3,20,68078217,Brandstwiete,,0,,5612,1,0
+14253_3,9,69146610,Brandstwiete,,0,,5612,1,0
+6955_3,17,66355975,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146572,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,3,68078159,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,1,66356396,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355786,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,9,69114548,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146565,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355760,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356247,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355837,Stadionstraße,,1,,2573,1,0
+14253_3,1532,68078207,Brandstwiete,,0,,5612,1,0
+14253_3,5,69146553,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,17,68078251,Brandstwiete,,0,,5612,1,0
+14253_3,17,68078250,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356401,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114607,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114487,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114441,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355761,Stadionstraße,,1,,2573,1,0
+6955_3,28,69114669,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114514,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114494,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356417,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078244,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355878,Stadionstraße,,1,,2574,1,0
+6955_3,21,66356323,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355720,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114576,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114482,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355908,Stadionstraße,,1,,2573,1,0
+6955_3,6,69114632,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355850,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,9,69114495,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355814,Stadionstraße,,1,,2573,1,0
+6955_3,1,66356341,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114589,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355960,Stadionstraße,,1,,2573,1,0
+6955_3,28,69114594,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355799,Stadionstraße,,1,,2573,1,0
+14253_3,28,69146502,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,2,66356423,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355809,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114556,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114541,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114511,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1218,69114260,Hauptbahnhof/ZOB,,0,4350,2569,1,0
+14253_3,1,68078230,Brandstwiete,,0,,5612,1,0
+14253_3,5,69146702,Brandstwiete,,0,,5612,1,0
+6955_3,17,66355758,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114652,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1533,69146529,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1219,69113849,"Schenefeld, Schenefelder Platz",,1,4355,2576,1,0
+6955_3,25,66355686,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355739,Stadionstraße,,1,,2573,1,0
+6955_3,1219,69113850,"Schenefeld, Schenefelder Platz",,1,4356,2576,1,0
+6955_3,17,66355775,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,1,66356425,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146552,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,56,66356023,Kraftwerk Tiefstack,,0,,2571,1,0
+6955_3,2,66356379,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078140,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,21,66356426,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355655,Stadionstraße,,1,,2573,1,0
+6955_3,21,66356215,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078149,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,20,66355945,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114443,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356205,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114646,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356339,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114661,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356360,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114654,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356305,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355755,Stadionstraße,,1,,2573,1,0
+6955_3,4,66356175,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,9,69146485,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355856,Stadionstraße,,1,,2574,1,0
+6955_3,24,66355662,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114616,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66356012,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,25,66355981,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146587,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,3,68078167,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,28,69146525,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355750,Stadionstraße,,1,,2574,1,0
+14253_3,1,68078121,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,2,66356410,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,21,66356324,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355900,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,24,66355675,Stadionstraße,,1,,2573,1,0
+6955_3,6,69114571,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146543,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,1,68078137,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,9,69146491,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,3,66356207,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,9,69146492,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1135,66355640,Stadionstraße,,1,,2573,1,0
+6955_3,21,66356320,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356369,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114483,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,21,66356382,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,6,69114660,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356224,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,6,69114678,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,3,68078107,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,17,66355930,Stadionstraße,,1,,2574,1,0
+6955_3,5,69114642,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355651,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114644,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078123,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,23,66355830,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355849,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,20,66355716,Stadionstraße,,1,,2573,1,0
+6955_3,1,66356337,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114534,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355870,Stadionstraße,,1,,2574,1,0
+6955_3,25,66355628,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355992,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,1532,68078203,Brandstwiete,,0,,5612,1,0
+14253_3,34,68078171,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,20,66355697,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114613,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355952,Stadionstraße,,1,,2573,1,0
+6955_3,1135,66355631,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356220,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114598,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,23,66355823,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355898,Stadionstraße,,1,,2574,1,0
+6955_3,24,66355676,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355917,Stadionstraße,,1,,2573,1,0
+14253_3,19,68078282,Brandstwiete,,0,,5612,1,0
+14253_3,34,68078090,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,2,66356391,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078259,Brandstwiete,,0,,5612,1,0
+14253_3,34,68078091,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,17,66355970,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355996,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355793,Stadionstraße,,1,,2573,1,0
+6955_3,22,66356232,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,3,68078157,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,1,68078126,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,2,66356254,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,34,68078098,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,19,66355857,Stadionstraße,,1,,2574,1,0
+14253_3,34,68078092,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,1,68078141,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,2,66356384,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078310,Brandstwiete,,0,,5612,1,0
+6955_3,5,69114611,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114602,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078134,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,1533,69146534,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,660,69114426,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355650,Stadionstraße,,1,,2573,1,0
+14253_3,28,69146518,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,20,66355958,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355683,Stadionstraße,,1,,2573,1,0
+14253_3,17,68078249,Brandstwiete,,0,,5612,1,0
+6955_3,6,69114659,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,28,69146519,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,23,66355828,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355848,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,6,69114628,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078119,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,20,66355724,Stadionstraße,,1,,2573,1,0
+14253_3,3,68078286,Brandstwiete,,0,,5612,1,0
+14253_3,17,68078225,Brandstwiete,,0,,5612,1,0
+6955_3,1135,66355634,Stadionstraße,,1,,2573,1,0
+6955_3,10,69114506,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356333,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1532,68078208,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355986,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114584,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66356005,Stadionstraße,,1,,2574,1,0
+14253_3,17,68078231,Brandstwiete,,0,,5612,1,0
+6955_3,6,69114626,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355874,Stadionstraße,,1,,2574,1,0
+6955_3,28,69114648,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355851,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,28,69114662,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355748,Stadionstraße,,1,,2574,1,0
+14253_3,17,68078226,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356276,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356310,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356197,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1533,69146532,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,5,69114572,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66356004,Stadionstraße,,1,,2574,1,0
+6955_3,5,69114582,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355674,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355665,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,6,69114623,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356222,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,24,66355684,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355907,Stadionstraße,,1,,2573,1,0
+14253_3,28,69146594,Brandstwiete,,0,,5612,1,0
+14253_3,1532,68078206,Brandstwiete,,0,,5612,1,0
+14253_3,1,68078125,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,28,69114655,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355773,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,17,68078256,Brandstwiete,,0,,5612,1,0
+14253_3,28,69146499,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1133,66355635,Stadionstraße,,1,,2573,1,0
+6955_3,22,66356257,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356294,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114473,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,6,69114643,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356365,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355831,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355780,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,19,68078301,Brandstwiete,,0,,5612,1,0
+6955_3,24,66355737,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355813,Stadionstraße,,1,,2573,1,0
+6955_3,22,66356255,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114532,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356350,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356277,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,22,66356226,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,22,66356261,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114647,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1082,68078118,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,24,66355680,Stadionstraße,,1,,2573,1,0
+6955_3,28,69114573,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356383,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,22,66356225,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355698,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355937,Stadionstraße,,1,,2574,1,0
+14253_3,20,68078276,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356286,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355959,Stadionstraße,,1,,2573,1,0
+6955_3,1135,66355632,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355987,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355847,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,21,66356397,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355733,Stadionstraße,,1,,2573,1,0
+6955_3,660,69114423,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078307,Brandstwiete,,0,,5612,1,0
+6955_3,8,69114418,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356307,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078146,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,19,66355841,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355842,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,17,66355915,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355685,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356266,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356199,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,21,66356418,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355838,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355736,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355896,Stadionstraße,,1,,2574,1,0
+6955_3,352,66356186,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,352,66356229,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355966,Stadionstraße,,1,,2573,1,0
+14253_3,1,68078127,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,17,68078234,Brandstwiete,,0,,5612,1,0
+14253_3,17,68078247,Brandstwiete,,0,,5612,1,0
+6955_3,10,69114433,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,9,69146497,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,9,69114452,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355902,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,1532,68078209,Brandstwiete,,0,,5612,1,0
+6955_3,17,66355626,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355950,Stadionstraße,,1,,2573,1,0
+14253_3,17,68078263,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356317,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,352,66356179,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355766,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356312,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356282,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355862,Stadionstraße,,1,,2574,1,0
+6955_3,1,66356171,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,28,69146511,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355796,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355754,Stadionstraße,,1,,2573,1,0
+6955_3,23,66355888,Stadionstraße,,1,,2574,1,0
+14253_3,34,68078100,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,10,69114501,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356295,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,3,68078278,Brandstwiete,,0,,5612,1,0
+6955_3,1,66356314,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356287,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1532,68078211,Brandstwiete,,0,,5612,1,0
+6955_3,20,66355943,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355666,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114528,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114609,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114497,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,23,66355827,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355722,Stadionstraße,,1,,2573,1,0
+6955_3,6,69114668,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355756,Stadionstraße,,1,,2573,1,0
+14253_3,20,68078275,Brandstwiete,,0,,5612,1,0
+14253_3,9,69146483,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,5,69146617,Brandstwiete,,0,,5612,1,0
+6955_3,1137,66355618,"Schenefeld, Schenefelder Platz",,1,,2576,1,0
+6955_3,3,66356201,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356352,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356290,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114415,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114490,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356349,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355984,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355936,Stadionstraße,,1,,2574,1,0
+6955_3,1,66356412,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355693,Stadionstraße,,1,,2574,1,0
+6955_3,19,66355741,Stadionstraße,,1,,2573,1,0
+14253_3,1082,68078114,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,5,69146585,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,20,66355955,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355703,Stadionstraße,,1,,2573,1,0
+6955_3,21,66356430,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355826,Stadionstraße,,1,,2573,1,0
+14253_3,9,69146482,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,20,68078298,Brandstwiete,,0,,5612,1,0
+6955_3,5,69114560,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,9,69146523,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,9,69114527,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078182,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,9,69146486,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,28,69114504,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355991,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,1,68078190,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,17,68078261,Brandstwiete,,0,,5612,1,0
+6955_3,1219,69114257,Hauptbahnhof/ZOB,,0,4346,2569,1,0
+6955_3,19,66355798,Stadionstraße,,1,,2573,1,0
+14253_3,3,68078154,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,20,68078284,Brandstwiete,,0,,5612,1,0
+14253_3,1082,68078112,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,21,66356431,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355880,Stadionstraße,,1,,2574,1,0
+6955_3,1,66356170,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356242,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,28,69146505,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,5,69146575,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,17,68078258,Brandstwiete,,0,,5612,1,0
+6955_3,17,66355734,Stadionstraße,,1,,2573,1,0
+6955_3,2,66356388,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114550,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356347,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078189,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,5,69114565,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,9,69146520,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1,66356362,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,3,68078105,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,2,66356351,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,34,68078096,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,20,68078287,Brandstwiete,,0,,5612,1,0
+6955_3,17,66355909,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146699,Brandstwiete,,0,,5612,1,0
+14253_3,28,69146500,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,9,69114440,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355659,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114536,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114498,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,6,69114677,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,17,68078255,Brandstwiete,,0,,5612,1,0
+6955_3,9,69114486,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146571,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355765,Stadionstraße,,1,,2573,1,0
+14253_3,9,69146493,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66356007,Stadionstraße,,1,,2574,1,0
+6955_3,1,66356345,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114651,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,20,68078270,Brandstwiete,,0,,5612,1,0
+6955_3,5,69114581,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146650,Brandstwiete,,0,,5612,1,0
+14253_3,1,68078191,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,25,66355982,Stadionstraße,,1,,2573,1,0
+14253_3,34,68078103,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,1218,69114267,Kraftwerk Tiefstack,,0,4352,2584,1,0
+6955_3,20,66355729,Stadionstraße,,1,,2573,1,0
+6955_3,352,66356231,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356190,Kraftwerk Tiefstack,,0,,2566,1,0
+6955_3,9,69114535,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114500,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,17,68078229,Brandstwiete,,0,,5612,1,0
+6955_3,1,66356355,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1135,66355630,Stadionstraße,,1,,2573,1,0
+6955_3,23,66355819,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355791,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,20,66355963,Stadionstraße,,1,,2573,1,0
+6955_3,1218,69114270,Kraftwerk Tiefstack,,0,,2586,1,0
+6955_3,17,66355744,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,20,66355964,Stadionstraße,,1,,2573,1,0
+6955_3,2,66356408,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355927,Stadionstraße,,1,,2574,1,0
+6955_3,19,66355989,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146573,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,21,66356376,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355869,Stadionstraße,,1,,2574,1,0
+6955_3,19,66355708,Stadionstraße,,1,,2573,1,0
+6955_3,23,66355824,Stadionstraße,,1,,2573,1,0
+14253_3,9,69146496,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,20,68078285,Brandstwiete,,0,,5612,1,0
+6955_3,352,66356181,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146584,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,352,66356178,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355732,Stadionstraße,,1,,2573,1,0
+14253_3,28,69146512,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,3,66356304,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078252,Brandstwiete,,0,,5612,1,0
+14253_3,1,68078132,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,19,66355893,Stadionstraße,,1,,2574,1,0
+14253_3,17,68078245,Brandstwiete,,0,,5612,1,0
+6955_3,5,69114681,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,3,68078162,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,24,66355639,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355691,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355957,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355803,Stadionstraße,,1,,2573,1,0
+14253_3,34,68078102,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,5,69114614,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114624,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355877,Stadionstraße,,1,,2574,1,0
+14253_3,34,68078087,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,1134,66355633,Stadionstraße,,1,,2573,1,0
+14253_3,34,68078170,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,28,69114621,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078136,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,9,69114512,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114656,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1262,69146527,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,1,68078122,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,9,69114522,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356368,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355795,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,6,69114672,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114509,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355941,Stadionstraße,,1,,2574,1,0
+6955_3,663,69114256,Kraftwerk Tiefstack,,0,,2584,1,0
+14253_3,3,68078152,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,5,69146557,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355764,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355778,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,5,69146554,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,28,69114600,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355790,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,56,66355619,"Schenefeld, Schenefelder Platz",,1,,2576,1,0
+6955_3,28,69114620,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356370,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114683,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1532,68078303,Brandstwiete,,0,,5612,1,0
+6955_3,5,69114633,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078135,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,3,66356268,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356331,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356301,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356334,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356343,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114665,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356298,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355969,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355953,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114552,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078110,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,1218,69113862,"Schenefeld, Schenefelder Platz",,1,4364,2578,1,0
+6955_3,5,69114434,Kraftwerk Tiefstack,,0,,2580,1,0
+6955_3,3,66356203,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114470,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114448,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078148,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,4,66356172,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,3,68078104,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,4,66356177,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146538,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,23,66355818,Stadionstraße,,1,,2573,1,0
+6955_3,21,66356413,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114520,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,24,66355681,Stadionstraße,,1,,2573,1,0
+6955_3,22,66356260,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356236,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146625,Brandstwiete,,0,,5612,1,0
+6955_3,10,69114431,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356169,U Steinstraße (Deichtorplatz),,0,,2564,1,0
+6955_3,3,66356195,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356316,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146586,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355802,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114437,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1532,68078210,Brandstwiete,,0,,5612,1,0
+6955_3,8,69114416,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,21,66356424,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,6,69114673,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078306,Brandstwiete,,0,,5612,1,0
+14253_3,3,68078156,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,28,69146509,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355770,Stadionstraße,,1,,2573,1,0
+14253_3,19,68078214,Brandstwiete,,0,,5612,1,0
+6955_3,28,69114630,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1082,68078115,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,24,66355979,Stadionstraße,,1,,2573,1,0
+6955_3,6,69114666,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146556,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1135,66355643,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356311,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114618,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,9,69146522,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,5,69114583,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,9,69146487,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,17,68078238,Brandstwiete,,0,,5612,1,0
+14253_3,1532,68078200,Brandstwiete,,0,,5612,1,0
+14253_3,3,68078166,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,21,66356428,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078308,Brandstwiete,,0,,5612,1,0
+14253_3,5,69146536,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,3,68078163,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,1,66356367,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114474,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356265,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114542,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114590,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078180,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,21,66356325,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356292,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356270,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1218,69113854,"Schenefeld, Schenefelder Platz",,1,4358,2576,1,0
+6955_3,5,69114567,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114445,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,10,69114478,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355843,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,1082,68078117,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,3,66356200,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078133,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,6,69114622,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114653,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114526,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,25,66355638,Stadionstraße,,1,,2573,1,0
+6955_3,23,66355926,Stadionstraße,,1,,2574,1,0
+14253_3,1,68078174,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,8,69146533,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,5,69146574,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,21,66356414,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146566,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355808,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114485,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,10,69114508,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,23,66355746,Stadionstraße,,1,,2574,1,0
+6955_3,1,66356338,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1218,69113856,"Schenefeld, Schenefelder Platz",,1,4360,2576,1,0
+6955_3,19,66355895,Stadionstraße,,1,,2574,1,0
+6955_3,3,66356221,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66356014,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,28,69114639,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356252,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,22,66356187,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078185,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,17,66355752,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,17,66355919,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114464,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356243,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1532,68078294,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355797,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146579,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,34,68078109,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,19,66355858,Stadionstraße,,1,,2574,1,0
+6955_3,9,69114551,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355973,Stadionstraße,,1,,2573,1,0
+14253_3,19,68078213,Brandstwiete,,0,,5612,1,0
+14253_3,1,68078187,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,19,66355740,Stadionstraße,,1,,2573,1,0
+6955_3,28,69114667,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,3,68078165,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,5,69114612,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355884,Stadionstraße,,1,,2574,1,0
+6955_3,1135,66355629,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355782,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,2,66356390,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,34,68078101,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,23,66355889,Stadionstraße,,1,,2574,1,0
+6955_3,1,66356359,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078236,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356419,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146541,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355971,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355738,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146569,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355785,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,17,68078248,Brandstwiete,,0,,5612,1,0
+6955_3,1218,69114262,Hauptbahnhof/ZOB,,0,4351,2569,1,0
+6955_3,19,66355883,Stadionstraße,,1,,2574,1,0
+14253_3,20,68078295,Brandstwiete,,0,,5612,1,0
+6955_3,9,69114521,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356239,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356288,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,22,66356256,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114505,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114563,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078144,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,20,66355718,Stadionstraße,,1,,2573,1,0
+6955_3,6,69114566,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355962,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355932,Stadionstraße,,1,,2574,1,0
+6955_3,663,69113863,Stadionstraße,,1,,2589,1,0
+14253_3,9,69146490,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1,66356217,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,6,69114457,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114450,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356196,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078181,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,28,69114595,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146582,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1,66356336,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114439,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114604,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114538,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355976,Stadionstraße,,1,,2573,1,0
+6955_3,1,66356395,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356263,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356364,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,24,66355735,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146544,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,34,68078093,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,3,66356297,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114657,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1218,69113855,"Schenefeld, Schenefelder Platz",,1,4359,2576,1,0
+6955_3,9,69114554,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1532,68078201,Brandstwiete,,0,,5612,1,0
+6955_3,352,66356184,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078265,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356372,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355822,Stadionstraße,,1,,2573,1,0
+14253_3,1,68078215,Brandstwiete,,0,,5612,1,0
+14253_3,5,69146563,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,3,66356241,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,25,66355637,Stadionstraße,,1,,2573,1,0
+14253_3,1,68078309,Brandstwiete,,0,,5612,1,0
+14253_3,34,68078086,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,23,66355928,Stadionstraße,,1,,2574,1,0
+6955_3,9,69114442,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355875,Stadionstraße,,1,,2574,1,0
+6955_3,21,66356422,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146568,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355779,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,28,69146508,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355673,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355846,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,5,69146562,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1137,66355617,"Schenefeld, Schenefelder Platz",,1,,2576,1,0
+6955_3,17,66355913,Stadionstraße,,1,,2573,1,0
+6955_3,20,66355652,Stadionstraße,,1,,2573,1,0
+6955_3,10,69114502,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,28,69146510,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,641,69114481,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,28,69146515,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355854,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355916,Stadionstraße,,1,,2573,1,0
+14253_3,1,68078145,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,5,69146540,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,3,66356269,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66356000,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355993,Stadionstraße,,1,,2574,1,0
+6955_3,21,66356380,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1532,68078302,Brandstwiete,,0,,5612,1,0
+14253_3,5,69146580,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,5,69146578,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,20,66355660,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355871,Stadionstraße,,1,,2574,1,0
+6955_3,20,66355653,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355774,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,352,66356180,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355772,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356240,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,28,69146503,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,5,69114462,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146626,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355742,Stadionstraße,,1,,2573,1,0
+6955_3,1133,66355648,Stadionstraße,,1,,2573,1,0
+14253_3,17,68078239,Brandstwiete,,0,,5612,1,0
+6955_3,5,69114601,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355868,Stadionstraße,,1,,2574,1,0
+14253_3,9,69146664,Brandstwiete,,0,,5612,1,0
+14253_3,1532,68078204,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356244,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114580,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,10,69114471,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355933,Stadionstraße,,1,,2574,1,0
+14253_3,1,68078192,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,28,69114663,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356267,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355794,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355914,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355852,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,6,69114456,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355700,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355840,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114517,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356358,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,25,66355687,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355789,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,3,66356193,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,6,69114459,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,8,69114421,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,6,69114569,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,21,66356212,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356356,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146549,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,17,68078237,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356378,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355776,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,2,66356407,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146558,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,20,66355714,Stadionstraße,,1,,2573,1,0
+6955_3,2,66356371,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078254,Brandstwiete,,0,,5612,1,0
+14253_3,20,68078283,Brandstwiete,,0,,5612,1,0
+14253_3,3,68078164,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,5,69114671,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078108,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,4,66356173,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355890,Stadionstraße,,1,,2574,1,0
+6955_3,17,66355999,Stadionstraße,,1,,2574,1,0
+6955_3,20,66355721,Stadionstraße,,1,,2573,1,0
+6955_3,19,66356003,Stadionstraße,,1,,2574,1,0
+6955_3,1,66356366,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114493,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,660,69114422,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114446,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355668,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146701,Brandstwiete,,0,,5612,1,0
+6955_3,1,66356435,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355839,Stadionstraße,,1,,2573,1,0
+14253_3,28,69146504,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,34,68078099,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,28,69114599,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114513,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1135,66355642,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114593,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66356002,Stadionstraße,,1,,2574,1,0
+14253_3,17,68078260,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355707,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355702,Stadionstraße,,1,,2573,1,0
+6955_3,660,69114429,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355935,Stadionstraße,,1,,2574,1,0
+6955_3,28,69114629,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355891,Stadionstraße,,1,,2574,1,0
+6955_3,5,69114606,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355939,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,5,69146561,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,20,68078222,Brandstwiete,,0,,5612,1,0
+6955_3,22,66356189,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355709,Stadionstraße,,1,,2574,1,0
+14253_3,5,69146570,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,19,68078281,Brandstwiete,,0,,5612,1,0
+6955_3,20,66355961,Stadionstraße,,1,,2573,1,0
+14253_3,1,68078233,Brandstwiete,,0,,5612,1,0
+14253_3,1533,69146530,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1218,69114263,Hauptbahnhof/ZOB,,0,4353,2569,1,0
+6955_3,21,66356216,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,21,66356433,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146583,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,17,68078264,Brandstwiete,,0,,5612,1,0
+6955_3,660,69114428,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078176,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,3,66356285,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356381,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,19,66355859,Stadionstraße,,1,,2574,1,0
+6955_3,25,66355636,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114488,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114465,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356271,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1219,69113858,"Schenefeld, Schenefelder Platz",,1,4362,2578,1,0
+6955_3,3,66356273,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355757,Stadionstraße,,1,,2573,1,0
+14253_3,9,69146494,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,5,69114640,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355771,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114592,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,17,68078228,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356402,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,22,66356234,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114436,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114529,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114608,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,5,69114641,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66356001,Stadionstraße,,1,,2574,1,0
+14253_3,1532,68078199,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355865,Stadionstraße,,1,,2574,1,0
+14253_3,28,69146507,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,5,69114603,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114455,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355768,Stadionstraße,,1,,2573,1,0
+14253_3,3,68078155,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,28,69114638,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,6,69114670,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114546,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114650,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,20,68078271,Brandstwiete,,0,,5612,1,0
+6955_3,20,66355949,Stadionstraße,,1,,2573,1,0
+14253_3,5,69146564,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1135,66355647,Stadionstraße,,1,,2573,1,0
+14253_3,9,69146495,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,3,66356202,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114617,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,25,66355645,Stadionstraße,,1,,2573,1,0
+6955_3,6,69114458,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,56,66356019,Hauptbahnhof/ZOB,,0,,2569,1,0
+6955_3,19,66355807,Stadionstraße,,1,,2573,1,0
+6955_3,3,66356192,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355730,Stadionstraße,,1,,2573,1,0
+6955_3,1,66356342,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078178,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,9,69114524,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,5,69146539,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,642,69114467,Rathausmarkt,,0,,2581,1,0
+6955_3,9,69114555,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355954,Stadionstraße,,1,,2573,1,0
+6955_3,17,66355995,Stadionstraße,,1,,2574,1,0
+6955_3,6,69114568,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356394,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,20,68078219,Brandstwiete,,0,,5612,1,0
+6955_3,1218,69113860,"Schenefeld, Schenefelder Platz",,1,4363,2578,1,0
+6955_3,9,69114549,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356415,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,25,66355649,Stadionstraße,,1,,2573,1,0
+6955_3,25,66355646,Stadionstraße,,1,,2573,1,0
+14253_3,20,68078299,Brandstwiete,,0,,5612,1,0
+6955_3,17,66355844,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,28,69114635,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1533,69146531,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,1,68078184,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,1,68078175,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,9,69114444,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,20,66355946,Stadionstraße,,1,,2573,1,0
+14253_3,1532,68078196,Brandstwiete,,0,,5612,1,0
+6955_3,1,66356363,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078193,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,1,68078124,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,3,68078160,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,20,68078274,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355711,Stadionstraße,,1,,2574,1,0
+14253_3,9,69146489,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,5,69146560,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,5,69146700,Brandstwiete,,0,,5612,1,0
+14253_3,1532,68078293,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356283,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,17,68078253,Brandstwiete,,0,,5612,1,0
+6955_3,23,66355815,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355749,Stadionstraße,,1,,2574,1,0
+14253_3,20,68078273,Brandstwiete,,0,,5612,1,0
+6955_3,352,66356185,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1532,68078197,Brandstwiete,,0,,5612,1,0
+14253_3,20,68078290,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356251,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1532,68078198,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355836,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355682,Stadionstraße,,1,,2573,1,0
+6955_3,6,69114676,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,9,69114491,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,17,66355689,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355805,Stadionstraße,,1,,2573,1,0
+6955_3,1,66356264,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,10,69114503,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,19,66355892,Stadionstraße,,1,,2574,1,0
+6955_3,28,69114454,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356219,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1,68078183,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,1082,68078116,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,3,68078272,Brandstwiete,,0,,5612,1,0
+6955_3,20,66355728,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355731,Stadionstraße,,1,,2573,1,0
+14253_3,28,69146514,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,19,66355712,Stadionstraße,,1,,2574,1,0
+6955_3,17,66356015,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+14253_3,1,68078142,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,2,66356211,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,1262,69146526,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+14253_3,1,68078143,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,17,66355904,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,17,66355690,Stadionstraße,,1,,2573,1,0
+6955_3,1219,69113857,"Schenefeld, Schenefelder Platz",,1,4361,2578,1,0
+6955_3,6,69114674,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,3,66356299,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,5,69114615,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,34,68078169,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+14253_3,9,69146681,Brandstwiete,,0,,5612,1,0
+6955_3,20,66355715,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114585,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,24,66355701,Stadionstraße,,1,,2573,1,0
+6955_3,24,66355980,Stadionstraße,,1,,2573,1,0
+6955_3,21,66356385,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,56,66355620,"Schenefeld, Schenefelder Platz",,1,,2576,1,0
+6955_3,56,66355623,"Schenefeld, Schenefelder Platz",,1,,2578,1,0
+6955_3,19,66355801,Stadionstraße,,1,,2573,1,0
+14253_3,1,68078131,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,1135,66355644,Stadionstraße,,1,,2573,1,0
+14253_3,1,68078179,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,6,69114570,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356416,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355727,Stadionstraße,,1,,2573,1,0
+6955_3,5,69114461,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,21,66356399,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355997,Stadionstraße,,1,,2574,1,0
+6955_3,9,69114438,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,21,66356427,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,23,66355931,Stadionstraße,,1,,2574,1,0
+14253_3,1532,68078304,Brandstwiete,,0,,5612,1,0
+6955_3,3,66356280,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146567,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,6,69114631,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,28,69146524,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,1220,66355627,Stadionstraße,,1,,2574,1,0
+6955_3,28,69114562,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,17,68078240,Brandstwiete,,0,,5612,1,0
+14253_3,5,69146581,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,352,66356183,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,5,69146550,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,17,66355994,Stadionstraße,,1,,2574,1,0
+6955_3,19,66355882,Stadionstraße,,1,,2574,1,0
+6955_3,20,66355956,Stadionstraße,,1,,2573,1,0
+6955_3,19,66355873,Stadionstraße,,1,,2574,1,0
+6955_3,24,66355663,Stadionstraße,,1,,2573,1,0
+6955_3,1,66356330,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356393,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1163,69114475,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,1,68078173,Lufthansa-Basis (Haupteingang),,1,,5614,1,0
+6955_3,22,66356235,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,3,68078269,Brandstwiete,,0,,5612,1,0
+14253_3,20,68078218,Brandstwiete,,0,,5612,1,0
+14253_3,17,68078305,Brandstwiete,,0,,5612,1,0
+6955_3,19,66355710,Stadionstraße,,1,,2574,1,0
+6955_3,9,69114449,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356335,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,2,66356373,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114625,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1135,66355641,Stadionstraße,,1,,2573,1,0
+6955_3,23,66355817,Stadionstraße,,1,,2573,1,0
+6955_3,1,66356340,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355906,Stadionstraße,,1,,2573,1,0
+6955_3,2,66356327,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114525,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,56,66355625,"Schenefeld, Schenefelder Platz",,1,,2578,1,0
+6955_3,3,66356245,Kraftwerk Tiefstack,,0,,2565,1,0
+14253_3,20,68078220,Brandstwiete,,0,,5612,1,0
+6955_3,2,66356228,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,9,69114539,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,2,66356210,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,1,66356329,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355763,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114484,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,660,69114476,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,28,69114596,Kraftwerk Tiefstack,,0,,2579,1,0
+14253_3,17,68078227,Brandstwiete,,0,,5612,1,0
+14253_3,5,69146548,Lufthansa-Basis (Haupteingang),,1,,5615,1,0
+6955_3,3,66356303,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,20,66355726,Stadionstraße,,1,,2573,1,0
+6955_3,21,66356322,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,17,66355753,"Schenefeld, Schenefelder Platz",,1,,2575,1,0
+6955_3,23,66355833,Stadionstraße,,1,,2573,1,0
+6955_3,9,69114531,Kraftwerk Tiefstack,,0,,2579,1,0
+6955_3,1,66356326,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,3,66356238,Kraftwerk Tiefstack,,0,,2565,1,0
+6955_3,28,69114597,Kraftwerk Tiefstack,,0,,2579,1,0
