@@ -66,3 +66,27 @@ test('finds stops near a point, grouped by name, with distance, modes and lines'
   assert.equal(near[0].platforms.length, 5);
   assert.deepEqual(await nearbyStops(GTFS, 53.60, 10.10, { radiusM: 500 }), []);
 });
+
+test('a stop picked by platform IDs records the destinations it serves', async () => {
+  const { buildBoardConfig } = await import('../tools/gtfs.mjs');
+  const one = await buildTimetable(GTFS, { stops: [{ label: 'One platform', gtfsStopIds: ['de:02000:11003:3:110011'] }] });
+  const cfg = buildBoardConfig({ stops: [{ label: 'One platform', gtfsStopIds: ['de:02000:11003:3:110011'] }] }, one);
+  const expected = [...new Set(one.stops[0].deps.map((d) => one.headsigns[d[2]]))].sort();
+  assert.deepEqual(cfg.stops[0].headsigns, expected);
+  assert.ok(expected.length > 0);
+  const all = buildBoardConfig({ stops: [{ label: 'All', gtfsName: 'Rathausmarkt' }] }, tt);
+  assert.equal(all.stops[0].headsigns, undefined); // whole stop: no direction filter
+});
+
+test('splitDirections turns one stop into a card per platform, labelled by its main destination', async () => {
+  const { expandSplitStops, labelSplitStops } = await import('../tools/gtfs.mjs');
+  const cfg = await expandSplitStops(GTFS, { stops: [{ label: 'Rathausmarkt', gtfsName: 'Rathausmarkt', splitDirections: true }, { label: 'Other', gtfsName: 'Rathausmarkt' }] });
+  const t = await buildTimetable(GTFS, cfg);
+  const out = labelSplitStops(cfg, t);
+  const split = out.config.stops.filter((s) => s.label.startsWith('Rathausmarkt → '));
+  assert.ok(split.length >= 2, 'at least two directions');
+  assert.ok(split.every((s) => s.gtfsStopIds.length === 1));
+  assert.ok(out.timetable.stops.every((s) => s.deps.length > 0), 'platforms without departures are dropped');
+  assert.equal(out.config.stops.at(-1).label, 'Other'); // unsplit stops stay as they are
+  assert.equal(out.config.stops.length, out.timetable.stops.length);
+});

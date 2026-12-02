@@ -4,7 +4,7 @@
 // Without --gtfs it downloads HVV's newest timetable into private/gtfs/.
 
 import { readFileSync, writeFileSync } from 'node:fs';
-import { buildTimetable } from './gtfs.mjs';
+import { buildTimetable, buildBoardConfig, expandSplitStops, labelSplitStops } from './gtfs.mjs';
 import { fetchLatestGtfs } from './download.mjs';
 
 const args = process.argv.slice(2);
@@ -12,8 +12,8 @@ const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1
 const configPath = opt('--config') ?? 'private/config.json';
 const out = opt('--out') ?? 'private/board.json';
 
-const config = JSON.parse(readFileSync(configPath, 'utf8'));
-if (!config.stops?.length) throw new Error(`${configPath} has no stops`);
+const rawConfig = JSON.parse(readFileSync(configPath, 'utf8'));
+if (!rawConfig.stops?.length) throw new Error(`${configPath} has no stops`);
 
 let dir = opt('--gtfs');
 if (!dir) {
@@ -23,15 +23,9 @@ if (!dir) {
 }
 
 const t0 = Date.now();
-const timetable = await buildTimetable(dir, config);
-const board = {
-  config: {
-    location: config.location ?? null,
-    lang: config.lang ?? 'en',
-    stops: config.stops.map(({ label, name, city, geofoxId, lines }) => ({ label, name: name ?? label, city: city ?? 'Hamburg', geofoxId, lines })),
-  },
-  timetable,
-};
+const expanded = await expandSplitStops(dir, rawConfig);
+const { config, timetable } = labelSplitStops(expanded, await buildTimetable(dir, expanded));
+const board = { config: buildBoardConfig(config, timetable), timetable };
 const text = JSON.stringify(board);
 writeFileSync(out, text);
 console.error(`Wrote ${out}: ${timetable.stops.map((s) => `${s.label} ${s.deps.length} departures`).join(', ')}; `

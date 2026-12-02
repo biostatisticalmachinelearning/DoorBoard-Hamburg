@@ -43,21 +43,25 @@ const secs = (t) => { const [h, m, s] = t.split(':').map(Number); return h * 360
  * config.stops[i]: { label, gtfsName? (exact stop_name, all platforms), gtfsStopIds? [...], lines? [...] }
  */
 export async function buildTimetable(dir, config) {
-  const stopIdTo = new Map(); // stop_id -> stop index
+  const stopIdTo = new Map(); // stop_id -> [card indexes] (a platform can feed several cards)
   await eachRow(dir, 'stops.txt', (r) => {
     config.stops.forEach((s, i) => {
-      if ((s.gtfsStopIds && s.gtfsStopIds.includes(r.stop_id)) || (s.gtfsName && r.stop_name === s.gtfsName)) stopIdTo.set(r.stop_id, i);
+      if ((s.gtfsStopIds && s.gtfsStopIds.includes(r.stop_id)) || (s.gtfsName && r.stop_name === s.gtfsName)) {
+        if (!stopIdTo.has(r.stop_id)) stopIdTo.set(r.stop_id, []);
+        stopIdTo.get(r.stop_id).push(i);
+      }
     });
   });
+  const matched = new Set([...stopIdTo.values()].flat());
   config.stops.forEach((s, i) => {
-    if (![...stopIdTo.values()].includes(i)) throw new Error(`No GTFS stop matches "${s.label}" (gtfsName/gtfsStopIds); try npm run find-stop`);
+    if (!matched.has(i)) throw new Error(`No GTFS stop matches "${s.label}" (gtfsName/gtfsStopIds); try npm run find-stop`);
   });
 
   const raw = config.stops.map(() => []); // [sec, trip_id]
   await eachRow(dir, 'stop_times.txt', (r) => {
-    const i = stopIdTo.get(r.stop_id);
-    if (i === undefined || r.pickup_type === '1' || !r.departure_time) return;
-    raw[i].push([secs(r.departure_time), r.trip_id]);
+    const cards = stopIdTo.get(r.stop_id);
+    if (!cards || r.pickup_type === '1' || !r.departure_time) return;
+    for (const i of cards) raw[i].push([secs(r.departure_time), r.trip_id]);
   });
   const wantedTrips = new Set(raw.flat().map(([, t]) => t));
 
@@ -160,4 +164,66 @@ export async function nearbyStops(dir, lat, lon, { radiusM = 1000 } = {}) {
       platforms: g.platforms.sort((a, b) => a.distanceM - b.distanceM),
     };
   }).filter((g) => g.lines.length).sort((a, b) => a.distanceM - b.distanceM);
+}
+
+/**
+ * The board's stop list for the relay. A stop chosen by platform (gtfsStopIds) is one direction of a
+ * stop, so it records the destinations its timetable serves; the live API reports both directions
+ * together and the relay keeps only these.
+ */
+export function buildBoardConfig(config, timetable) {
+  return {
+    location: config.location ?? null,
+    lang: config.lang ?? 'en',
+    stops: config.stops.map((s, i) => {
+      const out = { label: s.label, name: s.name ?? s.gtfsName ?? s.label, city: s.city ?? 'Hamburg', geofoxId: s.geofoxId, lines: s.lines };
+      if (s.gtfsStopIds?.length) {
+        out.headsigns = [...new Set(timetable.stops[i].deps.map((d) => timetable.headsigns[d[2]]))].sort();
+      }
+      return out;
+    }),
+  };
+}
+
+/**
+ * Optional: a stop with "splitDirections": true becomes one stop per platform (usually one per
+ * direction). Labels are finished by labelSplitStops once the timetable is built.
+ */
+export async function expandSplitStops(dir, config) {
+  const wanted = new Set(config.stops.filter((s) => s.splitDirections && s.gtfsName).map((s) => s.gtfsName));
+  if (!wanted.size) return config;
+  const platforms = new Map(); // name -> [stop_id]
+  await eachRow(dir, 'stops.txt', (r) => {
+    if (!wanted.has(r.stop_name)) return;
+    if (!platforms.has(r.stop_name)) platforms.set(r.stop_name, []);
+    platforms.get(r.stop_name).push(r.stop_id);
+  });
+  return {
+    ...config,
+    stops: config.stops.flatMap((s) => {
+      if (!(s.splitDirections && s.gtfsName)) return [s];
+      const ids = platforms.get(s.gtfsName) ?? [];
+      if (!ids.length) return [s]; // buildTimetable reports the unknown name
+      const { gtfsName, splitDirections, ...rest } = s;
+      return ids.map((id) => ({ ...rest, name: s.name ?? gtfsName, gtfsStopIds: [id], splitOf: s.label }));
+    }),
+  };
+}
+
+/** Names each split card "<label> → <its most frequent destination>" and drops platforms with no departures. */
+export function labelSplitStops(config, timetable) {
+  const keep = timetable.stops.map((s, i) => !config.stops[i].splitOf || s.deps.length > 0);
+  const stops = config.stops.map((s, i) => {
+    if (!s.splitOf) return s;
+    const counts = new Map();
+    for (const d of timetable.stops[i].deps) counts.set(d[2], (counts.get(d[2]) ?? 0) + 1);
+    const top = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
+    const { splitOf, ...rest } = s;
+    return { ...rest, label: top ? `${splitOf} → ${timetable.headsigns[top[0]]}` : splitOf };
+  });
+  const tstops = timetable.stops.map((s, i) => ({ ...s, label: stops[i].label }));
+  return {
+    config: { ...config, stops: stops.filter((_, i) => keep[i]) },
+    timetable: { ...timetable, stops: tstops.filter((_, i) => keep[i]) },
+  };
 }

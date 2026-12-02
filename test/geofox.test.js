@@ -84,3 +84,18 @@ test('Geofox filters to the configured lines', async () => {
   const d = await g.departures({ geofoxId: 'Master:11003', lines: ['105'] }, Date.parse('2026-12-02T07:05:00Z'));
   assert.deepEqual(d.map((x) => x.line), ['105']);
 });
+
+test('a direction card keeps only live departures to its own destinations', async () => {
+  const fetch = async () => Response.json(response);
+  const g = new Geofox({ user: 'u', password: 'p', fetch });
+  const stop = { geofoxId: 'Master:11003', headsigns: ['Kraftwerk Tiefstack', 'Stadionstraße'] };
+  const d = await g.departures(stop, Date.parse('2026-12-02T07:05:00Z'));
+  assert.deepEqual(d.map((x) => x.direction), ['Kraftwerk Tiefstack', 'Stadionstraße']);
+});
+
+test('destination matching ignores case, punctuation and spacing differences', async () => {
+  const { sameDestination } = await import('../src/geofox.js');
+  assert.ok(sameDestination('Hauptbahnhof/ZOB (Steintorwall)', 'hauptbahnhof zob steintorwall'));
+  assert.ok(sameDestination('Bf. Altona', 'Bf Altona'));
+  assert.ok(!sameDestination('Kraftwerk Tiefstack', 'Stadionstraße'));
+});

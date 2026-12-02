@@ -34,8 +34,13 @@ It lists each matching stop with its platforms and the lines serving them. Creat
 
 - `location`: for weather and warnings. Two decimals (about 1 km) is plenty; no need for your exact address.
 - `label`: what the card says.
-- `gtfsName`: the stop name exactly as `find-stop` prints it (all its platforms). To pick single
-  platforms instead (e.g. only one direction), use `"gtfsStopIds": ["de:02000:…", …]`.
+- `gtfsName`: the stop name exactly as `find-stop` prints it. One card shows all its platforms
+  (both directions).
+- `splitDirections` (optional, off by default): `true` shows one card per platform instead, usually
+  one per direction, each labelled with its main destination ("Rathausmarkt → Hauptbahnhof/ZOB").
+- `gtfsStopIds` (optional): pick platforms by hand instead of `gtfsName`, e.g. `["de:02000:…"]`
+  (`find-stop` lists each platform with its lines). Live times are then limited to the destinations
+  those platforms serve.
 - `name` (and `city`, default Hamburg): how hvv's live API knows the stop, usually the same name.
 - `lines` (optional): only these lines.
 - `lang`: `en` or `de` for weather warning texts.

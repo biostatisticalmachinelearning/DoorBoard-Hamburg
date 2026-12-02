@@ -78,6 +78,13 @@ export function parseDepartures(resp) {
   });
 }
 
+const norm = (s) => String(s ?? '').toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+/** True when two destination texts name the same place, ignoring case, punctuation and spacing. */
+export function sameDestination(a, b) {
+  return norm(a) === norm(b);
+}
+
 export class Geofox {
   constructor({ user, password, fetch = globalThis.fetch }) {
     this.auth = { user, password, fetch };
@@ -100,6 +107,8 @@ export class Geofox {
     const station = await this.stationFor(stop);
     const resp = await gti('departureList', departureListRequest(station, nowMs, max, windowMin), this.auth);
     const all = parseDepartures(resp);
-    return stop.lines?.length ? all.filter((d) => stop.lines.includes(d.line)) : all;
+    // A direction card (one platform of a stop) keeps only departures to the destinations it serves.
+    return all.filter((d) => (!stop.lines?.length || stop.lines.includes(d.line))
+      && (!stop.headsigns?.length || stop.headsigns.some((h) => sameDestination(h, d.direction))));
   }
 }
